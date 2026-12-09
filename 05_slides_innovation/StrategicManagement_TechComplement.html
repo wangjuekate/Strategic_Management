@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tech Complement: Build, Buy, or Partner</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+      :root { --ink: #111827; --muted: #4b5563; --line: #d1d5db; --accent: #0f766e; --soft: #f3f4f6; --warn: #b45309; --bad: #b91c1c; }
+      .reveal { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+      .reveal h1, .reveal h2, .reveal h3, .reveal h4 { text-transform: none; letter-spacing: 0; }
+      .reveal h2 { font-size: 1.15em; font-weight: 700; line-height: 1.15; margin-bottom: 0.45em; }
+      .reveal h3 { font-size: 0.72em; color: var(--accent); margin-bottom: 0.35em; }
+      .reveal h4 { font-size: 0.58em; color: var(--muted); margin-bottom: 0.4em; }
+      .reveal p, .reveal li { font-size: 0.48em; line-height: 1.45; color: var(--ink); }
+      .reveal ul { margin: 0.35em 0 0 1.1em; }
+      .reveal li { margin-bottom: 0.35em; }
+      .title-slide h2 { font-size: 1.35em; }
+      .subtitle { color: var(--muted); text-align: center; font-size: 0.5em; }
+      .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; text-align: left; align-items: center; }
+      .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+      .four-col { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: left; }
+      .box { background: var(--soft); border-left: 6px solid var(--accent); padding: 18px 22px; text-align: left; }
+      .box.warn { border-left-color: var(--warn); }
+      .box.bad { border-left-color: var(--bad); }
+      .card { background: var(--soft); border-top: 5px solid var(--accent); padding: 14px 16px; border-radius: 8px; text-align: left; }
+      .card p { font-size: 0.42em; }
+      .card.warn { border-top-color: var(--warn); }
+      .card.bad { border-top-color: var(--bad); }
+      .small { font-size: 0.42em; color: var(--muted); }
+      /* Figures are inlined <svg> (not <img>) so their data-beat groups can be
+         animated. Sized in reveal's 960x700 slide coordinates: vh units do not
+         scale with the deck. Rebuild with build_figures.py + inline_figures.py. */
+      .fig-embed svg { display: block; margin: 0 auto; width: auto; height: auto; max-width: 100%; max-height: 450px; }
+      .fig-cap { font-size: 0.42em; color: var(--muted); margin-top: 0.55em; }
+      .quote { font-size: 0.72em; font-weight: 600; line-height: 1.3; }
+      .quote .em { color: var(--accent); }
+      /* Figure beats cross-fade in place. Deliberately NOT fade-up: a transform on an
+         SVG <g> would slide diagram parts out of register with the arrows pointing at
+         them. Scoped to .fig-embed so reveal's own transform transition still drives
+         fade-up on the prose. */
+      .fig-embed .fragment { transition: opacity 0.35s ease; }
+      .reveal .closing-slide .closing-lead { font-size: .60em; color: var(--accent); margin: 0 0 24px; }
+      .closing-slide .three-col { align-items: stretch; }
+      .closing-slide .card h3 { font-size: .56em; }
+      .reveal .closing-slide .card p { font-size: .46em; line-height: 1.5; margin-bottom: 0; }
+      .closing-slide .closing-callout { margin: 22px 0; }
+      .closing-slide .closing-callout p { margin: 0; }
+      .reveal .closing-slide .closing-question { font-size: .58em; font-weight: 600; line-height: 1.4; margin: 22px 0 0; }
+      .reveal .closing-slide .simulation-footnote { font-size: .36em; color: var(--muted); margin: 20px 0 0; }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+
+        <!-- Title -->
+        <section class="title-slide">
+          <h2>Tech Complement: Build, Buy, or Partner</h2>
+          <p class="subtitle">MENT 4900 &middot; Module 05 &middot; Innovation, Digital &amp; AI Strategy &middot; Spring 2027</p>
+          <p class="subtitle">Case: Microsoft 2019 &middot; Mental model: Build&ndash;Buy&ndash;Partner</p>
+          <aside class="notes">Every capability question is secretly a make-or-get question. Open by asking the room what their team project needs to be great at &mdash; and who owns that capability today.</aside>
+        </section>
+
+
+        <!-- Hook -->
+        <section>
+          <h2>Can you build everything yourself?</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">Somebody name the one capability your team project cannot live without. <em>(they name one &mdash; an algorithm, a channel, a manufacturing line)</em></li>
+                <li class="fragment fade-up">Now: do you <strong>build</strong> it, <strong>buy</strong> it, or <strong>partner</strong> for it?</li>
+                <li class="fragment fade-up">The obvious answer is &ldquo;build &mdash; we control it.&rdquo; But control has a price: <strong>time, capital, and focus</strong> that could have gone somewhere else.</li>
+              </ul>
+            </div>
+            <div class="box fragment fade-up">
+              <h3>What to leave with today</h3>
+              <p><strong>Capabilities are not all-or-nothing.</strong> The question is not &ldquo;can we build it&rdquo; but <em>&ldquo;which capabilities must we own, and which can we access?&rdquo;</em></p>
+              <p class="small">Compare speed, cost, control, learning, and dependence &mdash; and plan for the dependency you keep, because every partner is a future constraint.</p>
+            </div>
+          </div>
+          <aside class="notes">Take a real capability from the room and run it through the three options out loud. The &ldquo;we control it&rdquo; instinct is the thing this module is here to challenge.</aside>
+        </section>
+
+        <!-- Story -->
+        <section>
+          <h2>Microsoft 2019: the partner play that changed a company</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">Through the 2010s, Microsoft rebuilt itself around the <strong>cloud</strong> &mdash; Azure, Office 365, developer tools. But the next frontier, frontier AI, was not something it had built first.</li>
+                <li class="fragment fade-up">In 2019 Microsoft made a deliberate <strong>partnership</strong> bet on OpenAI &mdash; $1 billion, cloud compute, integration into its products &mdash; rather than trying to win the research race alone.</li>
+                <li class="fragment fade-up">The bet became a dependency: Microsoft's AI strategy now leans on a partner's models, roadmap, and people. That is the trade they accepted &mdash; <strong>speed and learning for control.</strong></li>
+              </ul>
+            </div>
+            <div class="box warn fragment fade-up">
+              <h3>But look at what the choice decided</h3>
+              <p><strong>What they own</strong> &mdash; the cloud, the distribution, the enterprise relationships. <strong>What they access</strong> &mdash; frontier model research they could not credibly build before the market moved. <strong>What they manage</strong> &mdash; the dependency on a partner whose incentives are not identical to theirs.</p>
+              <p class="small">Build, buy, and partner are not moral choices. They are <strong>different bundles of speed, cost, control, learning, and dependence.</strong></p>
+            </div>
+          </div>
+          <aside class="notes">Keep the timeline honest: the big public OpenAI stakes came later; the strategic logic was already visible in 2019. Ask what Microsoft gave up that it may never fully get back.</aside>
+        </section>
+
+        <!-- Rule one -->
+        <section>
+          <h2>Rule one: sort by what you must own</h2>
+          <p class="quote fragment fade-up">Own the capabilities that <span class="em">define your advantage.</span> Access everything else &mdash; and name the dependency before it names you.</p>
+          <div class="two-col" style="margin-top: 22px;">
+            <div class="box bad fragment fade-up"><p>If the capability is <strong>your differentiated core</strong> &mdash; the reason a customer chooses you &mdash; renting it from a partner is a strategy on somebody else's timeline.</p></div>
+            <div class="box warn fragment fade-up"><p>If the capability is <strong>table stakes or a race against time</strong>, building it from scratch may be the slowest and most expensive way to lose.</p></div>
+          </div>
+          <p class="small fragment fade-up">The mistake is not partnering. The mistake is <strong>not knowing which shelf the capability sits on.</strong></p>
+          <aside class="notes">Have teams classify one capability from their own project into core vs table stakes before moving on. Get the classification out loud.</aside>
+        </section>
+
+        <!-- How to read it -->
+        <section>
+          <h2>How to read the choice &mdash; in order</h2>
+          <div class="three-col">
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>1 &middot; Speed</h3><p>How fast do you need it? A partner can hand you a working capability <strong>this quarter</strong>; building it may take years you do not have.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>2 &middot; Cost</h3><p>Capital outlay, operating expense, and <strong>opportunity cost</strong> of engineering time diverted from your core.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>3 &middot; Control</h3><p>Can you shape the roadmap, the pricing, the data, the switching cost? <strong>Who is in charge of your most important input?</strong></p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>4 &middot; Learning</h3><p>What do you internalize? Partnering can teach you a market fast &mdash; but you only keep what you deliberately absorb.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>5 &middot; Dependence</h3><p>The hidden axis. Every partner, every vendor, every rented capability is a <strong>dependency with its own incentives.</strong></p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>3+5 &middot; The pair to watch</h3><p>Control and dependence are two ends of the same lever: <strong>when you rent, you buy speed and sell influence.</strong></p></div>
+          </div>
+          <div class="box fragment fade-up" data-fragment-index="2" style="margin-top: 20px;">
+            <p>Score all five before choosing. Teams almost always argue about one axis and <strong>forget the dependency they are signing.</strong></p>
+          </div>
+          <aside class="notes">This is the five-axis scorecard. Ask which axis Microsoft traded away in 2019 &mdash; the answer should be control and dependence, in exchange for speed and learning.</aside>
+        </section>
+
+        <!-- Figure -->
+        <section>
+          <h2>The mental model &mdash; the Build&ndash;Buy&ndash;Partner map</h2>
+          <div class="fig-embed" role="img" aria-label="A map with the core capability question at the top, three routes of build, buy, and partner beneath it, and the five evaluation axes across the bottom, with the warning that every partner is a future constraint">
+<!--fig:Build_Buy_Partner-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 1128.0 706.0" width="1128" height="706" font-family="Segoe Print, Comic Sans MS, Bradley Hand, cursive">
+<defs><marker id="ah-Build_Buy_Partner" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e1e1e"/></marker></defs>
+<g data-beat="1"><rect x="304.00" y="40.00" width="520.00" height="104.00" rx="16.0" ry="16.0" fill="#e6fffa" stroke="#0f766e" stroke-width="2"/></g>
+<g data-beat="1"><text x="564.00" y="64.80" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">THE QUESTION</tspan><tspan x="564.00" dy="21.25">which capabilities must we OWN,</tspan><tspan x="564.00" dy="21.25">and which can we ACCESS?</tspan></text></g>
+<g data-beat="2"><path d="M 390.00,148.00 L 195.00,340.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g data-beat="2"><rect x="40.00" y="344.00" width="310.00" height="128.00" rx="16.0" ry="16.0" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/></g>
+<g data-beat="2"><text x="195.00" y="373.43" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="195.00">BUILD</tspan><tspan x="195.00" dy="21.25">own it, shape it, keep it</tspan><tspan x="195.00" dy="21.25">slowest · most capital</tspan><tspan x="195.00" dy="21.25">most control · most learning</tspan></text></g>
+<g data-beat="2"><path d="M 564.00,148.00 L 564.00,340.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g data-beat="2"><rect x="409.00" y="344.00" width="310.00" height="128.00" rx="16.0" ry="16.0" fill="#fff4e6" stroke="#b45309" stroke-width="2"/></g>
+<g data-beat="2"><text x="564.00" y="373.43" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">BUY</tspan><tspan x="564.00" dy="21.25">acquire a company, own the result</tspan><tspan x="564.00" dy="21.25">fast · very expensive</tspan><tspan x="564.00" dy="21.25">integration risk · culture risk</tspan></text></g>
+<g data-beat="3"><path d="M 738.00,148.00 L 933.00,340.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g data-beat="3"><rect x="778.00" y="344.00" width="310.00" height="128.00" rx="16.0" ry="16.0" fill="#f3f0ff" stroke="#5f3dc4" stroke-width="2"/></g>
+<g data-beat="3"><text x="933.00" y="373.43" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="933.00">PARTNER</tspan><tspan x="933.00" dy="21.25">access someone else&#x27;s capability</tspan><tspan x="933.00" dy="21.25">fastest · shared economics</tspan><tspan x="933.00" dy="21.25">learning yes · control NO</tspan></text></g>
+<g data-beat="4"><rect x="40.00" y="536.00" width="1048.00" height="64.00" rx="14.5" ry="14.5" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/></g>
+<g data-beat="4"><text x="564.00" y="562.70" font-size="18" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">Score every route on SPEED · COST · CONTROL · LEARNING · DEPENDENCE.</tspan><tspan x="564.00" dy="22.50">Every partner is a future constraint &mdash; plan the dependency before it plans you.</tspan></text></g>
+<g data-beat="4"><text x="564.00" y="653.40" font-size="16" fill="#4b5563" text-anchor="middle"><tspan x="564.00">Microsoft 2019: traded control and dependence for speed and learning &mdash; and made the dependency the center of its strategy.</tspan></text></g>
+</svg>
+<!--/fig:Build_Buy_Partner-->
+</div>
+          <p class="fig-cap fragment fade-up" data-fragment-index="99">In this order, because the order matters. <strong>Ask the ownership question first; the route almost picks itself.</strong></p>
+          <aside class="notes">Beat 1 is the question. Beats 2 and 3 are the routes. Beat 4 is the scorecard and the dependency warning &mdash; the part they should recite in the simulation.</aside>
+        </section>
+
+        <!-- Key takeaway -->
+        <section class="closing-slide">
+          <h2>Key takeaway</h2>
+          <p class="closing-lead">Own the core. Access the rest &mdash; and manage every dependency you keep.</p>
+          <div class="three-col">
+            <div class="card">
+              <h3>1 &middot; Build</h3>
+              <p><strong>For your differentiated core.</strong><br>Slow and expensive, but you keep control and the learning stays inside.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Buy</h3>
+              <p><strong>When you need the capability and the market has it.</strong><br>Fast ownership &mdash; if the integration and the price survive scrutiny.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Partner</h3>
+              <p><strong>For speed and learning.</strong><br>You rent the capability and sell a little influence. Name the dependency now.</p>
+            </div>
+          </div>
+          <div class="box warn closing-callout">
+            <p><strong>Never stop at the route.</strong> The route is only as good as the five-axis score behind it &mdash; and the dependency you plan for on day one.</p>
+          </div>
+          <p class="closing-question">If your most important capability lives at a partner,<br>what happens the day their priorities change?</p>
+          <aside class="notes">Return to the opening capability from the room and re-score it on the five axes. Then ask each team to name one capability they must own and one dependency they will manage in their project.</aside>
+        </section>
+
+        <!-- Simulation introduction -->
+        <section class="closing-slide">
+          <h2>Next: Microsoft&rsquo;s AI Partnership</h2>
+          <p class="closing-lead">You are Microsoft&rsquo;s executive team in 2019, deciding how to enter the frontier-AI race.</p>
+          <div class="box closing-callout">
+            <p><strong>The challenge:</strong> Azure is growing, but frontier AI is moving faster than internal research can credibly match. Should Microsoft build, buy, or partner &mdash; and how should it safeguard the dependency it chooses?</p>
+          </div>
+          <div class="three-col simulation-steps">
+            <div class="card">
+              <h3>1 &middot; Share evidence</h3>
+              <p>Read your role briefing. Consult the <strong>two colleagues</strong> named in your first question; each holds information you need.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Coordinate choices</h3>
+              <p>The <strong>CFO, CMO, COO, and CTO</strong> make recommendations. Explain the evidence, trade-off, and dependency behind yours.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Set priorities</h3>
+              <p>Share recommendations in team chat. The <strong>CEO ranks the four questions</strong> and explains the first priority using the Build&ndash;Buy&ndash;Partner map.</p>
+            </div>
+          </div>
+          <p class="simulation-footnote">Use the case evidence and the fictional planning assumptions in your briefing.</p>
+          <aside class="notes">The simulation reopens the 2019 Microsoft decision with clearly labeled fictional management assumptions. The CEO receives no private briefing, so recommendations must travel through team chat. The CEO&rsquo;s reason should name the route, the five-axis trade, and one dependency with a safeguard. Introduce the process without revealing the allocation or preferred ranking.</aside>
+        </section>
+
+
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+    <script><!--narration-->
+      window.NARRATION = {};
+      <!--/narration--></script>
+    <script>
+      // Each inlined figure carries data-beat="N" groups written by
+      // build_figures.py. Turn them into reveal fragments so the drawing builds
+      // up one beat at a time, in step with the speaker. Captions sit at index
+      // 99 so they always land last.
+      document.querySelectorAll('.fig-embed [data-beat]').forEach(function (g) {
+        g.classList.add('fragment');
+        g.setAttribute('data-fragment-index', g.getAttribute('data-beat'));
+      });
+
+      // Rehearsal / screen-capture mode. ?auto walks the deck; with no
+      // Narration.md compiled in (window.NARRATION is empty) every beat gets the
+      // 4s default, and ?auto=3500 overrides it with a fixed millisecond
+      // interval. Any key press stops it. To pace it against a real script,
+      // write Narration.md and run Tools/Figure_Convert/build_narration.py.
+      var auto = new URLSearchParams(location.search).get('auto');
+      var fixed = parseInt(auto, 10);
+      var running = auto !== null;
+      document.addEventListener('keydown', function () { running = false; });
+
+      function dwell() {
+        var i = Reveal.getIndices();
+        var key = i.h + ':' + (typeof i.f === 'number' ? i.f : -1);
+        var secs = (window.NARRATION || {})[key];
+        return fixed || (secs ? secs * 1000 : 4000);
+      }
+
+      function tick() {
+        if (!running) return;
+        setTimeout(function () {
+          if (!running) return;
+          var before = JSON.stringify(Reveal.getIndices());
+          Reveal.next();
+          if (JSON.stringify(Reveal.getIndices()) === before) return;  // end of deck
+          tick();
+        }, dwell());
+      }
+
+      Reveal.initialize({ hash: true, slideNumber: true, plugins: [ RevealNotes ] })
+        .then(function () { if (running) tick(); });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Evaluation: How Well Are We Doing?</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+      :root { --ink: #111827; --muted: #4b5563; --line: #d1d5db; --accent: #0f766e; --soft: #f3f4f6; --warn: #b45309; --bad: #b91c1c; }
+      .reveal { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+      .reveal h1, .reveal h2, .reveal h3, .reveal h4 { text-transform: none; letter-spacing: 0; }
+      .reveal h2 { font-size: 1.15em; font-weight: 700; line-height: 1.15; margin-bottom: 0.45em; }
+      .reveal h3 { font-size: 0.72em; color: var(--accent); margin-bottom: 0.35em; }
+      .reveal h4 { font-size: 0.58em; color: var(--muted); margin-bottom: 0.4em; }
+      .reveal p, .reveal li { font-size: 0.48em; line-height: 1.45; color: var(--ink); }
+      .reveal ul { margin: 0.35em 0 0 1.1em; }
+      .reveal li { margin-bottom: 0.35em; }
+      .title-slide h2 { font-size: 1.35em; }
+      .subtitle { color: var(--muted); text-align: center; font-size: 0.5em; }
+      .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; text-align: left; align-items: center; }
+      .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+      .four-col { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: left; }
+      .box { background: var(--soft); border-left: 6px solid var(--accent); padding: 18px 22px; text-align: left; }
+      .box.warn { border-left-color: var(--warn); }
+      .box.bad { border-left-color: var(--bad); }
+      .card { background: var(--soft); border-top: 5px solid var(--accent); padding: 14px 16px; border-radius: 8px; text-align: left; }
+      .card p { font-size: 0.42em; }
+      .card.warn { border-top-color: var(--warn); }
+      .card.bad { border-top-color: var(--bad); }
+      .small { font-size: 0.42em; color: var(--muted); }
+      .fig-embed svg { display: block; margin: 0 auto; width: auto; height: auto; max-width: 100%; max-height: 450px; }
+      .fig-cap { font-size: 0.42em; color: var(--muted); margin-top: 0.55em; }
+      .quote { font-size: 0.72em; font-weight: 600; line-height: 1.3; }
+      .quote .em { color: var(--accent); }
+      .fig-embed .fragment { transition: opacity 0.35s ease; }
+      .reveal .closing-slide .closing-lead { font-size: .60em; color: var(--accent); margin: 0 0 24px; }
+      .closing-slide .three-col { align-items: stretch; }
+      .closing-slide .card h3 { font-size: .56em; }
+      .reveal .closing-slide .card p { font-size: .46em; line-height: 1.5; margin-bottom: 0; }
+      .closing-slide .closing-callout { margin: 22px 0; }
+      .closing-slide .closing-callout p { margin: 0; }
+      .reveal .closing-slide .closing-question { font-size: .58em; font-weight: 600; line-height: 1.4; margin: 22px 0 0; }
+      .reveal .closing-slide .simulation-footnote { font-size: .36em; color: var(--muted); margin: 20px 0 0; }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+
+        <!-- Title -->
+        <section class="title-slide">
+          <h2>Evaluation: How Well Are We Doing?</h2>
+          <p class="subtitle">MENT 4900 &middot; Module 01 &middot; Assessing Organizational Performance &middot; Spring 2027</p>
+          <p class="subtitle">Case: NVIDIA 2023 &middot; Mental model: Balanced Scorecard + performance benchmarks</p>
+          <aside class="notes">A scorecard answers "how are we doing, compared with what, and can it last?" Open by asking for the first metric that comes to mind for a company &mdash; then ask whether that metric would have caught the problem early.</aside>
+        </section>
+
+
+        <!-- Hook -->
+        <section>
+          <h2>Great numbers today, gone tomorrow?</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">Revenue is up, the stock is up, the press is glowing. <strong>Every dashboard looks green.</strong></li>
+                <li class="fragment fade-up">Ask the harder questions: up <em>compared with what</em>? Better than the industry, or just floating on a wave? And if the wave breaks, <strong>what do we lose first?</strong></li>
+                <li class="fragment fade-up">Performance is a result. <strong>Competitive advantage is a question to investigate</strong> &mdash; and it is rarely visible in any single number.</li>
+              </ul>
+            </div>
+            <div class="box fragment fade-up">
+              <h3>What to leave with today</h3>
+              <p><strong>Measure with a benchmark, alert with a threshold, investigate with a question.</strong></p>
+              <p class="small">The balanced scorecard gives you four views so no single number can fool you.</p>
+            </div>
+          </div>
+          <aside class="notes">Use the room: somebody names revenue or profit as "the" metric. Ask what that metric would miss about a competitor's move. The scorecard is the answer.</aside>
+        </section>
+
+        <!-- Story -->
+        <section>
+          <h2>The chip boom and its shadow</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">By 2023 the AI boom had made NVIDIA the most visible chip company in the world. <strong>Its GPU and CUDA ecosystem</strong> looked like an unbeatable position.</li>
+                <li class="fragment fade-up">But look across the scorecard: <strong>customers</strong> are building their own silicon and courting new architectures. <strong>Internal process</strong> depends on scarce fabrication capacity. <strong>Learning and growth</strong> must outrun the copycats.</li>
+                <li class="fragment fade-up">A financial dashboard would say "amazing." <strong>A balanced scorecard would say "amazing, and here is what to watch."</strong></li>
+              </ul>
+            </div>
+            <div class="box warn fragment fade-up">
+              <h3>But look at what the scorecard sees</h3>
+              <p><strong>One view says strength; the other views say exposure.</strong> The benchmark keeps you honest: great against whom? The threshold tells you when to worry before the financials do.</p>
+              <p class="small">Distinguish observed performance from a claim of sustainable advantage. The scorecard organizes that distinction instead of hiding it.</p>
+            </div>
+          </div>
+          <aside class="notes">Then flip it: the scorecard is not a report card. It is an early-warning system &mdash; the customer view would light up before revenue does if a key customer shifts to custom silicon.</aside>
+        </section>
+
+        <!-- Rule one -->
+        <section>
+          <h2>Rule one: score what explains the future, not just what happened</h2>
+          <p class="quote fragment fade-up">Build the scorecard from <span class="em">financial, customer, internal-process, and learning-and-growth</span> views.</p>
+          <div class="two-col" style="margin-top: 22px;">
+            <div class="box bad fragment fade-up"><p>If you only score <strong>financial outcomes</strong>, you find out about the past &mdash; and you find out too late.</p></div>
+            <div class="box warn fragment fade-up"><p>If you score <strong>everything without benchmarks or thresholds</strong>, the dashboard is noise &mdash; green arrows with no standard, no trigger, no question.</p></div>
+          </div>
+          <p class="small fragment fade-up">For each metric: pick a <strong>benchmark</strong> (against whom?), set a <strong>warning threshold</strong> (at what level do we act?), and name the <strong>investigation</strong> the trigger starts. Metrics without triggers are decoration.</p>
+          <aside class="notes">The discipline is the trigger. Have teams say aloud: "if this metric hits this number, we will do this." A scorecard without that sentence is a wishlist.</aside>
+        </section>
+
+        <!-- How to read it -->
+        <section>
+          <h2>How to read it &mdash; four views, one story</h2>
+          <div class="four-col">
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Financial</h3><p>Profitability, growth, cash, shareholder returns. <strong>Outcomes of the past.</strong></p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Customer</h3><p>Share, retention, loyalty, pricing power. <strong>Early warning on demand.</strong></p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Internal process</h3><p>Quality, capacity, cycle time, cost. <strong>Can we actually deliver?</strong></p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Learning &amp; growth</h3><p>Talent, skills, R&amp;D, culture. <strong>Can we stay ahead?</strong></p></div>
+          </div>
+          <div class="box fragment fade-up" data-fragment-index="2" style="margin-top: 20px;">
+            <p>Benchmark = compare against whom. Threshold = act at what level. <strong>Question = what do we investigate when the trigger fires?</strong></p>
+          </div>
+          <aside class="notes">The four views cascade: learning feeds process, process feeds customers, customers feed financials. Ask which view would fire first for NVIDIA.</aside>
+        </section>
+
+        <!-- Figure -->
+        <section>
+          <h2>The mental model &mdash; the Balanced Scorecard</h2>
+          <div class="fig-embed" role="img" aria-label="Four balanced scorecard views cascading into financial outcomes, with benchmark threshold and investigation attached to each"><!--fig:Balanced_Scorecard-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 1128.0 706.0" width="1128" height="706" font-family="Segoe Print, Comic Sans MS, Bradley Hand, cursive">
+<defs><marker id="ah-Balanced_Scorecard" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e1e1e"/></marker></defs>
+<g data-beat="1"><rect x="40.00" y="60.00" width="1040.00" height="96.00" rx="16.0" ry="16.0" fill="#fff4e6" stroke="#b45309" stroke-width="2"/></g>
+<g data-beat="1"><text x="560.00" y="98.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="560.00">HOW WELL ARE WE DOING?</tspan><tspan x="560.00" dy="23.75">compared with what — and can it last?</tspan></text></g>
+<g data-beat="2"><path d="M 300.00,156.00 L 300.00,240.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Balanced_Scorecard)"/></g>
+<g data-beat="2"><path d="M 560.00,156.00 L 560.00,240.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Balanced_Scorecard)"/></g>
+<g data-beat="2"><path d="M 820.00,156.00 L 820.00,240.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Balanced_Scorecard)"/></g>
+<g data-beat="2"><path d="M 1040.00,156.00 L 1040.00,240.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Balanced_Scorecard)"/></g>
+<g data-beat="2"><rect x="40.00" y="244.00" width="520.00" height="130.00" rx="16.0" ry="16.0" fill="#e6fffa" stroke="#0f766e" stroke-width="2"/></g>
+<g data-beat="2"><text x="300.00" y="285.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="300.00">LEARNING &amp; GROWTH</tspan><tspan x="300.00" dy="23.75">talent, skills, R&amp;D, culture</tspan><tspan x="300.00" dy="23.75">NVIDIA: outrun the copycats</tspan></text></g>
+<g data-beat="3"><rect x="580.00" y="244.00" width="480.00" height="130.00" rx="16.0" ry="16.0" fill="#e6fffa" stroke="#0f766e" stroke-width="2"/></g>
+<g data-beat="3"><text x="820.00" y="285.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="820.00">INTERNAL PROCESS</tspan><tspan x="820.00" dy="23.75">quality, capacity, cycle time</tspan><tspan x="820.00" dy="23.75">NVIDIA: scarce fabrication</tspan></text></g>
+<g data-beat="4"><rect x="40.00" y="420.00" width="520.00" height="130.00" rx="16.0" ry="16.0" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/></g>
+<g data-beat="4"><text x="300.00" y="461.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="300.00">CUSTOMER</tspan><tspan x="300.00" dy="23.75">share, retention, loyalty</tspan><tspan x="300.00" dy="23.75">NVIDIA: rivals build custom silicon</tspan></text></g>
+<g data-beat="5"><rect x="580.00" y="420.00" width="480.00" height="130.00" rx="16.0" ry="16.0" fill="#fff4e6" stroke="#b45309" stroke-width="2"/></g>
+<g data-beat="5"><text x="820.00" y="461.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="820.00">FINANCIAL</tspan><tspan x="820.00" dy="23.75">profitability, growth, cash</tspan><tspan x="820.00" dy="23.75">outcomes of the past</tspan></text></g>
+<g data-beat="6"><path d="M 300.00,550.00 L 300.00,610.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g data-beat="6"><path d="M 820.00,550.00 L 820.00,610.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g data-beat="6"><rect x="44.00" y="612.00" width="1040.00" height="62.00" rx="14.5" ry="14.5" fill="#f8f9fa" stroke="#111827" stroke-width="2"/></g>
+<g data-beat="6"><text x="564.00" y="639.00" font-size="18" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">BENCHMARK (against whom?) · THRESHOLD (act when?) · INVESTIGATION (what do we check?)</tspan><tspan x="564.00" dy="22.50">the customer view would fire before revenue does</tspan></text></g>
+</svg>
+<!--/fig:Balanced_Scorecard--></div>
+          <p class="fig-cap fragment fade-up" data-fragment-index="99">Learning feeds process, process feeds customers, customers feed financials. <strong>Watch the upstream views for the earliest warning.</strong></p>
+          <aside class="notes">Beats 1&ndash;6 build the cascade. NVIDIA's financial view says strength; the customer and process views say exposure. Ask which metric would have fired first in 2023.</aside>
+        </section>
+
+        <!-- Key takeaway -->
+        <section class="closing-slide">
+          <h2>Key takeaway</h2>
+          <p class="closing-lead">A scorecard tells you how you're doing &mdash; it does not tell you why.</p>
+          <div class="three-col">
+            <div class="card">
+              <h3>1 &middot; Score</h3>
+              <p><strong>Four views, one story.</strong><br>Financial, customer, internal process, learning &amp; growth &mdash; so no single number can fool you.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Benchmark</h3>
+              <p><strong>Compared with what?</strong><br>A great number against the wrong comparison is a story, not a finding.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Trigger</h3>
+              <p><strong>Act at what level?</strong><br>Every metric needs a threshold and an investigation &mdash; or it is decoration.</p>
+            </div>
+          </div>
+          <div class="box warn closing-callout">
+            <p><strong>Observed performance is not a claim of sustainable advantage.</strong> Distinguish the two, benchmark honestly, and let the trigger tell you when the advantage is at risk.</p>
+          </div>
+          <p class="closing-question">Which measure would warn you first<br>that the advantage is slipping?</p>
+          <aside class="notes">Return to NVIDIA: the customer view &mdash; key customers shifting to custom silicon &mdash; would fire before revenue does. Then move to the simulation.</aside>
+        </section>
+
+        <!-- Simulation introduction -->
+        <section class="closing-slide">
+          <h2>Next: NVIDIA&rsquo;s Balanced Scorecard</h2>
+          <p class="closing-lead">You are NVIDIA&rsquo;s leadership in 2023, designing the scorecard that will keep the AI advantage honest.</p>
+          <div class="box closing-callout">
+            <p><strong>The challenge:</strong> Build a balanced scorecard with one metric per view &mdash; financial, customer, internal process, and learning &amp; growth. For each, set a benchmark and a warning threshold, then decide which measure would signal NVIDIA's weakening first.</p>
+          </div>
+          <div class="three-col simulation-steps">
+            <div class="card">
+              <h3>1 &middot; Share evidence</h3>
+              <p>Read your role briefing. Consult the <strong>two colleagues</strong> named in your first question; each holds information you need.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Coordinate choices</h3>
+              <p>The <strong>CFO, CMO, COO, and CTO</strong> make recommendations. Explain the evidence, benchmark, and threshold behind yours.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Set priorities</h3>
+              <p>Share recommendations in team chat. The <strong>CEO ranks the four questions</strong> and explains the first priority using the Balanced Scorecard.</p>
+            </div>
+          </div>
+          <p class="simulation-footnote">Use the case evidence and the fictional planning assumptions in your briefing.</p>
+          <aside class="notes">The case uses NVIDIA's 2023 AI-chip boom and the GPU/CUDA position, including rivals and supply constraints. Briefings add clearly labeled fictional management assumptions. The CEO receives no private briefing, so recommendations must travel through team chat. The CEO's reason should name the first-priority measure, its benchmark, its threshold, and the investigation the trigger starts.</aside>
+        </section>
+
+
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+    <script><!--narration-->
+      window.NARRATION = {};
+      <!--/narration--></script>
+    <script>
+      document.querySelectorAll('.fig-embed [data-beat]').forEach(function (g) {
+        g.classList.add('fragment');
+        g.setAttribute('data-fragment-index', g.getAttribute('data-beat'));
+      });
+
+      var auto = new URLSearchParams(location.search).get('auto');
+      var fixed = parseInt(auto, 10);
+      var running = auto !== null;
+      document.addEventListener('keydown', function () { running = false; });
+
+      function dwell() {
+        var i = Reveal.getIndices();
+        var key = i.h + ':' + (typeof i.f === 'number' ? i.f : -1);
+        var secs = (window.NARRATION || {})[key];
+        return fixed || (secs ? secs * 1000 : 4000);
+      }
+
+      function tick() {
+        if (!running) return;
+        setTimeout(function () {
+          if (!running) return;
+          var before = JSON.stringify(Reveal.getIndices());
+          Reveal.next();
+          if (JSON.stringify(Reveal.getIndices()) === before) return;
+          tick();
+        }, dwell());
+      }
+
+      Reveal.initialize({ hash: true, slideNumber: true, plugins: [ RevealNotes ] })
+        .then(function () { if (running) tick(); });
+    </script>
+  </body>
+</html>

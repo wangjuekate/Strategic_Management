@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Summary &amp; Reflection</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+      :root { --ink: #111827; --muted: #4b5563; --line: #d1d5db; --accent: #0f766e; --soft: #f3f4f6; --warn: #b45309; --bad: #b91c1c; }
+      .reveal { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+      .reveal h1, .reveal h2, .reveal h3, .reveal h4 { text-transform: none; letter-spacing: 0; }
+      .reveal h2 { font-size: 1.15em; font-weight: 700; line-height: 1.15; margin-bottom: 0.45em; }
+      .reveal h3 { font-size: 0.72em; color: var(--accent); margin-bottom: 0.35em; }
+      .reveal h4 { font-size: 0.58em; color: var(--muted); margin-bottom: 0.4em; }
+      .reveal p, .reveal li { font-size: 0.48em; line-height: 1.45; color: var(--ink); }
+      .reveal ul { margin: 0.35em 0 0 1.1em; }
+      .reveal li { margin-bottom: 0.35em; }
+      .title-slide h2 { font-size: 1.35em; }
+      .subtitle { color: var(--muted); text-align: center; font-size: 0.5em; }
+      .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; text-align: left; align-items: center; }
+      .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+      .four-col { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: left; }
+      .box { background: var(--soft); border-left: 6px solid var(--accent); padding: 18px 22px; text-align: left; }
+      .box.warn { border-left-color: var(--warn); }
+      .box.bad { border-left-color: var(--bad); }
+      .card { background: var(--soft); border-top: 5px solid var(--accent); padding: 14px 16px; border-radius: 8px; text-align: left; }
+      .card p { font-size: 0.42em; }
+      .card.warn { border-top-color: var(--warn); }
+      .card.bad { border-top-color: var(--bad); }
+      .small { font-size: 0.42em; color: var(--muted); }
+      .fig-embed svg { display: block; margin: 0 auto; width: auto; height: auto; max-width: 100%; max-height: 450px; }
+      .fig-cap { font-size: 0.42em; color: var(--muted); margin-top: 0.55em; }
+      .quote { font-size: 0.72em; font-weight: 600; line-height: 1.3; }
+      .quote .em { color: var(--accent); }
+      .fig-embed .fragment { transition: opacity 0.35s ease; }
+      .reveal .closing-slide .closing-lead { font-size: .60em; color: var(--accent); margin: 0 0 24px; }
+      .closing-slide .three-col { align-items: stretch; }
+      .closing-slide .card h3 { font-size: .56em; }
+      .reveal .closing-slide .card p { font-size: .46em; line-height: 1.5; margin-bottom: 0; }
+      .closing-slide .closing-callout { margin: 22px 0; }
+      .closing-slide .closing-callout p { margin: 0; }
+      .reveal .closing-slide .closing-question { font-size: .58em; font-weight: 600; line-height: 1.4; margin: 22px 0 0; }
+      .reveal .closing-slide .simulation-footnote { font-size: .36em; color: var(--muted); margin: 20px 0 0; }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+
+        <!-- Title -->
+        <section class="title-slide">
+          <h2>Summary &amp; Reflection</h2>
+          <p class="subtitle">MENT 4900 &middot; Module 09 &middot; Concept Lecture &middot; Tuesday, November 3</p>
+          <p class="subtitle">Mental model: the eight-model integration map</p>
+          <aside class="notes">This is the module with no new tool &mdash; only the refusal to let the semester stay a pile of separate frameworks. Open by asking which model the room remembers best and what question it was answering.</aside>
+        </section>
+
+
+        <!-- Hook -->
+        <section>
+          <h2>What were all those models even <em>for</em>?</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">By now you have Porter&rsquo;s five forces, PESTEL, the value chain, VRIO, the balanced scorecard, innovation S-curves, CAGE, stakeholder analysis &mdash; eight separate lenses.</li>
+                <li class="fragment fade-up">Used alone, each lens answers one question. The danger is treating them as <strong>a menu to order from</strong>: pick a model, run it, present the grid.</li>
+                <li class="fragment fade-up">They work because they are <strong>phases of one question</strong> &mdash; what is going on outside, what is going on inside, where do we play, how do we win, how do we stay winning, and to whom are we accountable?</li>
+              </ul>
+            </div>
+            <div class="box fragment fade-up">
+              <h3>What to leave with today</h3>
+              <p><strong>The models are a sequence, not a menu.</strong></p>
+              <p class="small">The module is about integration: trace a single decision &mdash; any decision &mdash; through every model in order, and see which one actually changes the recommendation.</p>
+            </div>
+          </div>
+          <aside class="notes">The trap this module exists to break: &ldquo;we did a SWOT, therefore strategy.&rdquo; A model output is evidence, not a decision. Integration is the step where evidence becomes a recommendation someone can act on.</aside>
+        </section>
+
+        <!-- Story -->
+        <section>
+          <h2>One decision, eight lenses</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">Take a real decision from the course &mdash; say, <strong>a firm deciding whether to enter a new country.</strong> That one decision touches every module.</li>
+                <li class="fragment fade-up">Outside forces (PESTEL, five forces) say <strong>whether the arena is attractive.</strong> Internal analysis (value chain, VRIO) says <strong>whether the firm can compete there.</strong> Synthesis (SWOT) puts the two together.</li>
+                <li class="fragment fade-up">Innovation says whether the offer survives the S-curve. CAGE says which distance is lethal. Stakeholder analysis says who benefits and who pays. The scorecard says how the firm will know if it worked.</li>
+              </ul>
+            </div>
+            <div class="box warn fragment fade-up">
+              <h3>The discipline</h3>
+              <p><strong>Do not present eight grids.</strong> Trace the decision once, model by model, and let each model add exactly one thing the previous models could not see. The deck is a narrative, not a data dump.</p>
+              <p class="small">A team that runs eight models and produces eight slides has not integrated anything &mdash; it has produced eight separate projects that happen to share a company.</p>
+            </div>
+          </div>
+          <aside class="notes">Use the entry decision because it touches every lens. The point of the module is not to add a ninth model; it is to make the sequence visible on one decision. Integration is a skill, not a slide.</aside>
+        </section>
+
+        <!-- Rule one -->
+        <section>
+          <h2>Rule one: know the question each model answers</h2>
+          <p class="quote fragment fade-up">Never run a model without being able to say <span class="em">what question it answers that the others do not.</span></p>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up"><strong>PESTEL + five forces</strong> &rarr; is the <em>arena</em> attractive? (External, module 02)</li>
+                <li class="fragment fade-up"><strong>Value chain + VRIO</strong> &rarr; can <em>we</em> compete? (Internal, module 03)</li>
+                <li class="fragment fade-up"><strong>SWOT / synthesis</strong> &rarr; where do the two meet? (Module 04)</li>
+                <li class="fragment fade-up"><strong>Innovation S-curves</strong> &rarr; will the offer still win as the tech changes? (Module 05)</li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li class="fragment fade-up"><strong>CAGE + scenarios</strong> &rarr; which distance flips the strategy? (Global, module 06)</li>
+                <li class="fragment fade-up"><strong>Org design</strong> &rarr; is the structure aligned to execute? (Module 07)</li>
+                <li class="fragment fade-up"><strong>Stakeholder analysis</strong> &rarr; who benefits, who pays, what do we owe? (CSR, module 08)</li>
+                <li class="fragment fade-up"><strong>Balanced scorecard</strong> &rarr; how will we know it worked? (Performance, module 01)</li>
+              </ul>
+            </div>
+          </div>
+          <aside class="notes">This slide is the cheat sheet for the integration task. If a team cannot state a model&rsquo;s unique question, that model is probably decoration in their analysis &mdash; and decoration is the failure mode this module grades.</aside>
+        </section>
+
+        <!-- Rule two -->
+        <section>
+          <h2>Rule two: sequence beats parallel</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">The models were taught in a deliberate order: <strong>outside, then inside, then the meeting of the two, then the time dimension, then the boundaries, then execution, then accountability, then measurement.</strong></li>
+                <li class="fragment fade-up">Run them in that order on one decision. Each model should <strong>use the previous models&rsquo; outputs as inputs</strong> &mdash; not restart from zero.</li>
+                <li class="fragment fade-up">When a model contradicts an earlier one, <strong>do not smooth the conflict away</strong> &mdash; that contradiction is the actual strategy insight, and it is where the recommendation gets interesting.</li>
+              </ul>
+            </div>
+            <div class="box fragment fade-up">
+              <h3>The test</h3>
+              <p>After each model, ask: <strong>has my recommendation changed? If not, this model added nothing &mdash; cut it.</strong></p>
+              <p class="small">Eight models that each changed something is an integrated strategy. Eight models that each confirmed the same idea is eight copies of one argument.</p>
+            </div>
+          </div>
+          <aside class="notes">Emphasize the contradiction rule. Students love to smooth conflicts; real strategy is found where models disagree &mdash; attractive arena but weak capability means something different from attractive arena and strong capability.</aside>
+        </section>
+
+        <!-- Rule three -->
+        <section>
+          <h2>Rule three: reflect on what you would do differently</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">The module is called &ldquo;summary <strong>and reflection</strong>&rdquo; for a reason: the deliverable is not a better grid, it is <strong>a judgment about the process.</strong></li>
+                <li class="fragment fade-up">Which models changed your recommendation, and which were filler? Which case did you keep coming back to, and why?</li>
+                <li class="fragment fade-up">The strongest reflection names a <strong>specific mistake</strong> &mdash; a moment where the framework was used as decoration &mdash; and states what the student would do differently next time.</li>
+              </ul>
+            </div>
+            <div class="box warn fragment fade-up">
+              <h3>What a weak reflection looks like</h3>
+              <p>&ldquo;I learned a lot and now think strategically.&rdquo; That sentence is true and useless. A strong reflection is <strong>specific about the move that changed the answer.</strong> Vague improvement is not reflection &mdash; it is a summary wearing a costume.</p>
+              <p class="small">This is the difference the instructor will grade on: evidence that the sequence changed how you reason, not that you memorized the sequence.</p>
+            </div>
+          </div>
+          <aside class="notes">Give the room the honest version: some teams will have used a model as decoration and only realized it in the debrief. That realization is the point. Ask for one specific &ldquo;I would do this differently&rdquo; per team before they write.</aside>
+        </section>
+
+        <!-- Figure -->
+        <section>
+          <h2>The mental model &mdash; one decision through the whole sequence</h2>
+          <div class="fig-embed" role="img" aria-label="A linear pipeline of eight model families from external forces, internal capabilities, synthesis, innovation, global distance, organization design, stakeholders, and balanced scorecard, feeding into one decision, with a loop back to reflection"><!--fig:Eight_Model_Integration-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 1128.0 706.0" width="1128" height="706" font-family="Segoe Print, Comic Sans MS, Bradley Hand, cursive">
+<defs><marker id="ah-Eight_Model_Integration" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e1e1e"/></marker></defs>
+<g data-beat="1"><text x="564.00" y="52.00" font-size="18" fill="#1e1e1e" text-anchor="middle">ONE DECISION, EIGHT LENSES, IN ORDER</text></g>
+<g data-beat="2"><rect x="56.00" y="80.00" width="150.00" height="150.00" rx="16.0" ry="16.0" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/></g>
+<g data-beat="2"><text x="131.00" y="116.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="131.00">EXTERNAL</tspan><tspan x="131.00" dy="18.75">PESTEL</tspan><tspan x="131.00" dy="18.75">five forces</tspan><tspan x="131.00" dy="18.75">is the arena</tspan><tspan x="131.00" dy="18.75">attractive?</tspan></text></g>
+<g data-beat="3"><rect x="222.00" y="80.00" width="150.00" height="150.00" rx="16.0" ry="16.0" fill="#e6fffa" stroke="#0f766e" stroke-width="2"/></g>
+<g data-beat="3"><text x="297.00" y="116.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="297.00">INTERNAL</tspan><tspan x="297.00" dy="18.75">value chain</tspan><tspan x="297.00" dy="18.75">VRIO</tspan><tspan x="297.00" dy="18.75">can we</tspan><tspan x="297.00" dy="18.75">compete?</tspan></text></g>
+<g data-beat="4"><rect x="388.00" y="80.00" width="150.00" height="150.00" rx="16.0" ry="16.0" fill="#fff4e6" stroke="#b45309" stroke-width="2"/></g>
+<g data-beat="4"><text x="463.00" y="116.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="463.00">SYNTHESIS</tspan><tspan x="463.00" dy="18.75">SWOT</tspan><tspan x="463.00" dy="18.75">where do the</tspan><tspan x="463.00" dy="18.75">two meet?</tspan></text></g>
+<g data-beat="5"><rect x="554.00" y="80.00" width="150.00" height="150.00" rx="16.0" ry="16.0" fill="#f3f0ff" stroke="#6741d9" stroke-width="2"/></g>
+<g data-beat="5"><text x="629.00" y="116.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="629.00">INNOVATION</tspan><tspan x="629.00" dy="18.75">S-curves</tspan><tspan x="629.00" dy="18.75">will the offer</tspan><tspan x="629.00" dy="18.75">still win?</tspan></text></g>
+<g data-beat="6"><rect x="720.00" y="80.00" width="150.00" height="150.00" rx="16.0" ry="16.0" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/></g>
+<g data-beat="6"><text x="795.00" y="116.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="795.00">GLOBAL</tspan><tspan x="795.00" dy="18.75">CAGE</tspan><tspan x="795.00" dy="18.75">which distance</tspan><tspan x="795.00" dy="18.75">flips us?</tspan></text></g>
+<g data-beat="7"><rect x="886.00" y="80.00" width="150.00" height="150.00" rx="16.0" ry="16.0" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/></g>
+<g data-beat="7"><text x="961.00" y="116.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="961.00">ORG DESIGN</tspan><tspan x="961.00" dy="18.75">is structure</tspan><tspan x="961.00" dy="18.75">aligned to</tspan><tspan x="961.00" dy="18.75">execute?</tspan></text></g>
+<g data-beat="8"><path d="M 206.00,155.00 L 218.00,155.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Eight_Model_Integration)"/></g>
+<g data-beat="8"><path d="M 372.00,155.00 L 384.00,155.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Eight_Model_Integration)"/></g>
+<g data-beat="8"><path d="M 538.00,155.00 L 550.00,155.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Eight_Model_Integration)"/></g>
+<g data-beat="8"><path d="M 704.00,155.00 L 716.00,155.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Eight_Model_Integration)"/></g>
+<g data-beat="8"><path d="M 870.00,155.00 L 882.00,155.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Eight_Model_Integration)"/></g>
+<g data-beat="9"><rect x="56.00" y="300.00" width="150.00" height="150.00" rx="16.0" ry="16.0" fill="#f3f0ff" stroke="#6741d9" stroke-width="2"/></g>
+<g data-beat="9"><text x="131.00" y="336.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="131.00">STAKEHOLDER</tspan><tspan x="131.00" dy="18.75">who benefits,</tspan><tspan x="131.00" dy="18.75">who pays,</tspan><tspan x="131.00" dy="18.75">what do we</tspan><tspan x="131.00" dy="18.75">owe?</tspan></text></g>
+<g data-beat="10"><rect x="222.00" y="300.00" width="150.00" height="150.00" rx="16.0" ry="16.0" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/></g>
+<g data-beat="10"><text x="297.00" y="336.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="297.00">SCORECARD</tspan><tspan x="297.00" dy="18.75">how will we</tspan><tspan x="297.00" dy="18.75">know it</tspan><tspan x="297.00" dy="18.75">worked?</tspan></text></g>
+<g data-beat="11"><path d="M 372.00,375.00 L 500.00,375.00 L 500.00,155.00 L 550.00,155.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Eight_Model_Integration)"/></g>
+<g data-beat="11"><text x="436.00" y="330.00" font-size="14" fill="#4b5563" text-anchor="middle">stakeholders</text><text x="436.00" y="350.00" font-size="14" fill="#4b5563" text-anchor="middle">and scorecard</text><text x="436.00" y="370.00" font-size="14" fill="#4b5563" text-anchor="middle">close the loop</text></g>
+<g data-beat="12"><rect x="388.00" y="500.00" width="352.00" height="96.00" rx="16.0" ry="16.0" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/></g>
+<g data-beat="12"><text x="564.00" y="528.30" font-size="18" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">THE DECISION</tspan><tspan x="564.00" dy="22.50">each lens adds one thing</tspan><tspan x="564.00" dy="22.50">the others could not see</tspan></text></g>
+<g data-beat="13"><rect x="388.00" y="612.00" width="352.00" height="64.00" rx="14.5" ry="14.5" fill="#fff4e6" stroke="#b45309" stroke-width="2"/></g>
+<g data-beat="13"><text x="564.00" y="632.70" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">REFLECTION —</tspan><tspan x="564.00" dy="18.75">which model actually changed the answer?</tspan></text></g>
+<g data-beat="13"><path d="M 564.00,500.00 L 564.00,468.00 L 564.00,448.00 L 564.00,428.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Eight_Model_Integration)"/></g>
+<g data-beat="13"><text x="596.00" y="466.00" font-size="13" fill="#4b5563" text-anchor="middle">reflection loops back</text></g>
+</svg>
+<!--/fig:Eight_Model_Integration--></div>
+          <p class="fig-cap fragment fade-up" data-fragment-index="99">Run the sequence on one decision. Cut any model that does not change the recommendation.</p>
+          <aside class="notes">Beats 2&ndash;7 lay out the first six lenses, beats 9&ndash;10 the last two, beat 11 connects them as a loop, beat 12 is the decision, and beat 13 is reflection flowing back into the process. The figure is deliberately linear: sequence beats parallel.</aside>
+        </section>
+
+        <!-- Key takeaway -->
+        <section class="closing-slide">
+          <h2>Key takeaway</h2>
+          <p class="closing-lead">The eight models are one question asked in order &mdash; outside, inside, synthesis, time, distance, execution, accountability, measurement.</p>
+          <div class="three-col">
+            <div class="card">
+              <h3>1 &middot; Know the question</h3>
+              <p><strong>What does each lens add that others cannot?</strong><br>State it before you run the model.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Sequence the lenses</h3>
+              <p><strong>Feed each output into the next.</strong><br>Where models contradict, do not smooth &mdash; that contradiction is the insight.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Reflect honestly</h3>
+              <p><strong>Which model changed the answer?</strong><br>Name the decoration you cut, and what you would do differently.</p>
+            </div>
+          </div>
+          <div class="box warn closing-callout">
+            <p><strong>Eight models that each changed something is a strategy.</strong> Eight models that all confirmed the same idea is eight copies of one argument.</p>
+          </div>
+          <p class="closing-question">Pick one decision from this course.<br>Which lens changed your recommendation &mdash; and which one did you almost leave out?</p>
+          <aside class="notes">Close the semester by making integration personal. The reflection deliverable should be specific: a decision, a model that changed it, a model that was decoration, and one thing the student will do differently in the next strategy problem.</aside>
+        </section>
+
+
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+    <script><!--narration-->
+      window.NARRATION = {};
+      <!--/narration--></script>
+    <script>
+      document.querySelectorAll('.fig-embed [data-beat]').forEach(function (g) {
+        g.classList.add('fragment');
+        g.setAttribute('data-fragment-index', g.getAttribute('data-beat'));
+      });
+
+      var auto = new URLSearchParams(location.search).get('auto');
+      var fixed = parseInt(auto, 10);
+      var running = auto !== null;
+      document.addEventListener('keydown', function () { running = false; });
+
+      function dwell() {
+        var i = Reveal.getIndices();
+        var key = i.h + ':' + (typeof i.f === 'number' ? i.f : -1);
+        var secs = (window.NARRATION || {})[key];
+        return fixed || (secs ? secs * 1000 : 4000);
+      }
+
+      function tick() {
+        if (!running) return;
+        setTimeout(function () {
+          if (!running) return;
+          var before = JSON.stringify(Reveal.getIndices());
+          Reveal.next();
+          if (JSON.stringify(Reveal.getIndices()) === before) return;
+          tick();
+        }, dwell());
+      }
+
+      Reveal.initialize({ hash: true, slideNumber: true, plugins: [ RevealNotes ] })
+        .then(function () { if (running) tick(); });
+    </script>
+  </body>
+</html>

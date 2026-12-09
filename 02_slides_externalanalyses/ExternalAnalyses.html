@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>External Analyses</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+      :root { --ink: #111827; --muted: #4b5563; --line: #d1d5db; --accent: #0f766e; --soft: #f3f4f6; --warn: #b45309; --bad: #b91c1c; }
+      .reveal { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+      .reveal h1, .reveal h2, .reveal h3, .reveal h4 { text-transform: none; letter-spacing: 0; }
+      .reveal h2 { font-size: 1.15em; font-weight: 700; line-height: 1.15; margin-bottom: 0.45em; }
+      .reveal h3 { font-size: 0.72em; color: var(--accent); margin-bottom: 0.35em; }
+      .reveal h4 { font-size: 0.58em; color: var(--muted); margin-bottom: 0.4em; }
+      .reveal p, .reveal li { font-size: 0.48em; line-height: 1.45; color: var(--ink); }
+      .reveal ul { margin: 0.35em 0 0 1.1em; }
+      .reveal li { margin-bottom: 0.35em; }
+      .title-slide h2 { font-size: 1.35em; }
+      .subtitle { color: var(--muted); text-align: center; font-size: 0.5em; }
+      .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; text-align: left; align-items: center; }
+      .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+      .four-col { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: left; }
+      .box { background: var(--soft); border-left: 6px solid var(--accent); padding: 18px 22px; text-align: left; }
+      .box.warn { border-left-color: var(--warn); }
+      .box.bad { border-left-color: var(--bad); }
+      .card { background: var(--soft); border-top: 5px solid var(--accent); padding: 14px 16px; border-radius: 8px; text-align: left; }
+      .card p { font-size: 0.42em; }
+      .card.warn { border-top-color: var(--warn); }
+      .card.bad { border-top-color: var(--bad); }
+      .small { font-size: 0.42em; color: var(--muted); }
+      /* Figures are inlined <svg> (not <img>) so their data-beat groups can be
+         animated. Sized in reveal's 960x700 slide coordinates: vh units do not
+         scale with the deck. Rebuild with build_figures.py + inline_figures.py. */
+      .fig-embed svg { display: block; margin: 0 auto; width: auto; height: auto; max-width: 100%; max-height: 450px; }
+      .fig-cap { font-size: 0.42em; color: var(--muted); margin-top: 0.55em; }
+      .quote { font-size: 0.72em; font-weight: 600; line-height: 1.3; }
+      .quote .em { color: var(--accent); }
+      /* Figure beats cross-fade in place. Deliberately NOT fade-up: a transform on an
+         SVG <g> would slide diagram parts out of register with the arrows pointing at
+         them. Scoped to .fig-embed so reveal's own transform transition still drives
+         fade-up on the prose. */
+      .fig-embed .fragment { transition: opacity 0.35s ease; }
+      .reveal .closing-slide .closing-lead { font-size: .60em; color: var(--accent); margin: 0 0 24px; }
+      .closing-slide .three-col { align-items: stretch; }
+      .closing-slide .card h3 { font-size: .56em; }
+      .reveal .closing-slide .card p { font-size: .46em; line-height: 1.5; margin-bottom: 0; }
+      .closing-slide .closing-callout { margin: 22px 0; }
+      .closing-slide .closing-callout p { margin: 0; }
+      .reveal .closing-slide .closing-question { font-size: .58em; font-weight: 600; line-height: 1.4; margin: 22px 0 0; }
+      .reveal .closing-slide .simulation-footnote { font-size: .36em; color: var(--muted); margin: 20px 0 0; }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+
+        <!-- Title -->
+        <section class="title-slide">
+          <h2>External Analyses</h2>
+          <p class="subtitle">MENT 4900 &middot; Module 02 &middot; Concept Lecture &middot; Tuesday, November 3</p>
+          <p class="subtitle">Case: Netflix, 2019 &middot; Mental model: Porter&rsquo;s Five Forces with PESTEL</p>
+          <aside class="notes">Everyone can name a streaming service. Almost nobody can say where the money in the industry actually lands. That is the whole module. Open by asking who the most profitable streaming company was in 2019 &mdash; and why the answer was not obvious.</aside>
+        </section>
+
+
+        <!-- Hook -->
+        <section>
+          <h2>Who captures the value in this industry?</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">Netflix was the streaming giant of 2019. It had 167 million subscribers and it was <strong>spending more on content than almost anyone on earth.</strong></li>
+                <li class="fragment fade-up">Here is the uncomfortable question: <strong>if streaming is such a great business, why does everybody want in?</strong> Disney, Apple, Amazon, AT&amp;T, Comcast &mdash; they were all arriving in 2019.</li>
+                <li class="fragment fade-up">When everyone is rushing into a market, that is not a sign the market is easy. It is a sign the <strong>industry structure is about to change.</strong></li>
+              </ul>
+            </div>
+            <div class="box fragment fade-up">
+              <h3>What to leave with today</h3>
+              <p><strong>Industry profitability is a structural fact, not a company achievement.</strong></p>
+              <p class="small">Porter&rsquo;s Five Forces, with PESTEL as background, answers one question: <em>who captures the value in this industry?</em> Everything else in external analysis is in service of that answer.</p>
+            </div>
+          </div>
+          <aside class="notes">Resist the temptation to praise Netflix&rsquo;s strategy first. The model comes before the praise. Their success was partly brilliant execution and partly riding a structurally blessed moment that was ending in 2019.</aside>
+        </section>
+
+        <!-- Story -->
+        <section>
+          <h2>The year the industry changed</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">For a decade, Netflix had one structural advantage: <strong>the big studios were happy to license content and stay out of streaming.</strong> Licensing fees looked like free money.</li>
+                <li class="fragment fade-up">Then Disney decided it was leaving money on the table. In November 2019 <strong>Disney+ launched</strong>, pulling its own library off Netflix. Apple TV+ launched the same month. Amazon was already there.</li>
+                <li class="fragment fade-up">Netflix&rsquo;s suppliers &mdash; the studios &mdash; <strong>became its rivals overnight.</strong> Same content owners, same customers, now competing head-on.</li>
+              </ul>
+            </div>
+            <div class="box warn fragment fade-up">
+              <h3>Notice what actually changed</h3>
+              <p>It was not one force. It was <strong>the whole structure at once:</strong> rivalry rose (new platforms), supplier power flipped (the people you bought from now sell against you), and substitutes multiplied (free library back-catalogues, linear TV, social video).</p>
+              <p class="small">A studio entering streaming is the cleanest example of <em>vertical integration changing two forces simultaneously</em> &mdash; rivalry and supplier power.</p>
+            </div>
+          </div>
+          <aside class="notes">This is the case moment. Use the 2019 information boundary: Disney+ had just launched, nobody yet knew how big it would get. The exercise is not &ldquo;Netflix survived, so they were fine&rdquo; &mdash; that is hindsight.</aside>
+        </section>
+
+        <!-- Rule one -->
+        <section>
+          <h2>Rule one: define the industry boundary before touching the forces</h2>
+          <p class="quote fragment fade-up">The boundary decides <span class="em">which competitors, suppliers, and substitutes count.</span></p>
+          <div class="two-col" style="margin-top: 22px;">
+            <div class="box fragment fade-up">
+              <h3>Narrow definition</h3>
+              <p>&ldquo;Subscription video streaming.&rdquo; Then Disney+ is a new entrant, and Netflix looks dominant.</p>
+            </div>
+            <div class="box warn fragment fade-up">
+              <h3>Broad definition</h3>
+              <p>&ldquo;All video entertainment.&rdquo; Then Disney+ is a supplier &mdash; a content owner &mdash; that turned into a rival, and substitutes (social video, games, linear TV) are everywhere.</p>
+            </div>
+          </div>
+          <p class="small fragment fade-up">PESTEL supplies the background: the <strong>political and legal</strong> (streaming regulation), <strong>technological</strong> (bandwidth, recommendation algorithms), and <strong>social</strong> (cord-cutting) currents that shift the forces over time.</p>
+          <aside class="notes">Get the class to argue about the boundary for two minutes. The disagreement is the lesson: the answer to &ldquo;which force threatens profitability&rdquo; can flip purely because you drew the circle differently.</aside>
+        </section>
+
+        <!-- Rule two -->
+        <section>
+          <h2>Rule two: assess all five forces, then pick the one that constrains you</h2>
+          <div class="three-col">
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Supplier power</h3><p>Studios and content owners. In 2019 they were <strong>withdrawing the library and competing directly.</strong></p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Buyer power</h3><p>Subscribers with <strong>one-click cancel</strong> and low switching costs. Nobody is locked in.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>New entrants</h3><p>Disney+, Apple TV+, Amazon &mdash; <strong>entrants with bigger balance sheets</strong> than any incumbent.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="2"><h3>Substitutes</h3><p>Linear TV, free social video, games. <strong>Free attention</strong> competes with paid attention.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="2"><h3>Rivalry</h3><p>The streaming war: <strong>every platform has a content library and a price war.</strong></p></div>
+            <div class="card warn fragment fade-up" data-fragment-index="2"><h3>The pivot force</h3><p>The one force most likely to <strong>constrain profitability</strong> &mdash; here, rivalry fused with supplier power.</p></div>
+          </div>
+          <div class="box fragment fade-up" data-fragment-index="3" style="margin-top: 20px;">
+            <p>Your job is not to list five forces. Your job is to <strong>name the force that will cap your margin</strong> and explain the mechanism &mdash; then say what you would do about it.</p>
+          </div>
+          <aside class="notes">Separate facts from assumptions. Documented facts in 2019: Disney+ launch date, Apple TV+ launch, Amazon&rsquo;s streaming spend. Assumptions: how much library withdrawal hurts Netflix, whether entrants stay. The class should label each claim.</aside>
+        </section>
+
+        <!-- Rule three -->
+        <section>
+          <h2>Rule three: changing the boundary can change the answer</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">Say your industry is &ldquo;subscription streaming.&rdquo; The scariest force is <strong>new entrants</strong> &mdash; Disney+ and friends arriving with fresh capital.</li>
+                <li class="fragment fade-up">Now redraw the boundary as &ldquo;global video entertainment.&rdquo; The scariest force becomes <strong>supplier power</strong>: the studios that own the stories can simply stop renting them to you.</li>
+                <li class="fragment fade-up">The recommendation changes with the boundary. <strong>Responding to entrants is a different strategy from securing content supply.</strong></li>
+              </ul>
+            </div>
+            <div class="box bad fragment fade-up">
+              <h3>Test your recommendation against the boundary</h3>
+              <p><strong>If the answer to &ldquo;which force matters&rdquo; changes when you redraw the circle, you have not yet committed to a definition.</strong> A strategy built on an unexamined boundary is a strategy built on air.</p>
+              <p class="small">Netflix&rsquo;s own answer was vertical: fund original content so your supplier cannot become your rival without you. The boundary they chose made that response logical.</p>
+            </div>
+          </div>
+          <aside class="notes">Push the teams to state their industry boundary in one sentence before they mention any force. If two teams disagree on the boundary, have them argue that out first &mdash; it is the highest-leverage disagreement in the module.</aside>
+        </section>
+
+        <!-- Figure -->
+        <section>
+          <h2>The mental model &mdash; who captures the value?</h2>
+          <div class="fig-embed" role="img" aria-label="Five Forces diagram with Netflix at the center: new entrants above, supplier power left, buyer power right, substitutes lower left, industry rivalry lower right, and a bottom bar asking who captures the value in this industry"><!--fig:Five_Forces_Streaming-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 1128.0 706.0" width="1128" height="706" font-family="Segoe Print, Comic Sans MS, Bradley Hand, cursive">
+<defs><marker id="ah-Five_Forces_Streaming" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e1e1e"/></marker></defs>
+<g data-beat="1"><rect x="444.00" y="300.00" width="240.00" height="100.00" rx="16.0" ry="16.0" fill="#e6fffa" stroke="#0f766e" stroke-width="2"/></g>
+<g data-beat="1"><text x="564.00" y="328.30" font-size="18" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">NETFLIX</tspan><tspan x="564.00" dy="22.50">who captures the value</tspan><tspan x="564.00" dy="22.50">in this industry?</tspan></text></g>
+<g data-beat="2"><path d="M 564.00,170.00 L 544.00,292.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Five_Forces_Streaming)"/></g>
+<g data-beat="2"><rect x="364.00" y="56.00" width="400.00" height="114.00" rx="16.0" ry="16.0" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/></g>
+<g data-beat="2"><text x="564.00" y="84.10" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">NEW ENTRANTS</tspan><tspan x="564.00" dy="21.25">Disney+ · Apple TV+ · Amazon</tspan><tspan x="564.00" dy="21.25">studios become platforms</tspan><tspan x="564.00" dy="21.25">vertical integration</tspan></text></g>
+<g data-beat="3"><path d="M 370.00,310.00 L 436.00,326.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Five_Forces_Streaming)"/></g>
+<g data-beat="3"><rect x="56.00" y="246.00" width="314.00" height="126.00" rx="16.0" ry="16.0" fill="#fff4e6" stroke="#b45309" stroke-width="2"/></g>
+<g data-beat="3"><text x="213.00" y="276.23" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="213.00">SUPPLIER POWER</tspan><tspan x="213.00" dy="21.25">studios &amp; content owners</tspan><tspan x="213.00" dy="21.25">your suppliers become</tspan><tspan x="213.00" dy="21.25">your rivals</tspan></text></g>
+<g data-beat="4"><path d="M 758.00,310.00 L 692.00,326.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Five_Forces_Streaming)"/></g>
+<g data-beat="4"><rect x="758.00" y="246.00" width="314.00" height="126.00" rx="16.0" ry="16.0" fill="#f3f0ff" stroke="#6741d9" stroke-width="2"/></g>
+<g data-beat="4"><text x="915.00" y="276.23" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="915.00">BUYER POWER</tspan><tspan x="915.00" dy="21.25">subscribers</tspan><tspan x="915.00" dy="21.25">one-click cancel</tspan><tspan x="915.00" dy="21.25">zero switching cost</tspan></text></g>
+<g data-beat="5"><path d="M 370.00,525.00 L 470.00,428.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Five_Forces_Streaming)"/></g>
+<g data-beat="5"><rect x="56.00" y="466.00" width="314.00" height="126.00" rx="16.0" ry="16.0" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/></g>
+<g data-beat="5"><text x="213.00" y="496.23" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="213.00">SUBSTITUTES</tspan><tspan x="213.00" dy="21.25">linear TV · piracy</tspan><tspan x="213.00" dy="21.25">free social video · games</tspan><tspan x="213.00" dy="21.25">free attention wins</tspan></text></g>
+<g data-beat="6"><path d="M 758.00,525.00 L 658.00,428.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Five_Forces_Streaming)"/></g>
+<g data-beat="6"><rect x="758.00" y="466.00" width="314.00" height="126.00" rx="16.0" ry="16.0" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/></g>
+<g data-beat="6"><text x="915.00" y="496.23" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="915.00">INDUSTRY RIVALRY</tspan><tspan x="915.00" dy="21.25">the streaming war</tspan><tspan x="915.00" dy="21.25">every platform has a library</tspan><tspan x="915.00" dy="21.25">and a price war</tspan></text></g>
+<g data-beat="7"><rect x="56.00" y="616.00" width="1016.00" height="58.00" rx="14.5" ry="14.5" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/></g>
+<g data-beat="7"><text x="564.00" y="638.70" font-size="18" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">THE PIVOT FORCE: rivalry fused with supplier power —</tspan><tspan x="564.00" dy="22.50">a studio entering streaming raises BOTH, and margin is squeezed from two sides at once.</tspan></text></g>
+<g data-beat="7"><text x="564.00" y="705.40" font-size="16" fill="#4b5563" text-anchor="middle"><tspan x="564.00">And the industry boundary decides which force you even see.</tspan></text></g>
+</svg>
+<!--/fig:Five_Forces_Streaming--></div>
+          <p class="fig-cap fragment fade-up" data-fragment-index="99">PESTEL is the weather system; the five forces are the season. <strong>Name the boundary, then name the pivot force.</strong></p>
+          <aside class="notes">Beat 1 centers the question. Beats 2&ndash;6 bring in each force with its 2019 evidence. Beat 7 is the thesis: the studio move hits rivalry and supplier power at once, and the boundary determines which of the five you even see.</aside>
+        </section>
+
+        <!-- Key takeaway -->
+        <section class="closing-slide">
+          <h2>Key takeaway</h2>
+          <p class="closing-lead">The number that matters is not your revenue &mdash; it is who captures the value in your industry.</p>
+          <div class="three-col">
+            <div class="card">
+              <h3>1 &middot; Boundary</h3>
+              <p><strong>What industry are you really in?</strong><br>Use PESTEL for background, then draw the circle and say it out loud.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Pivot force</h3>
+              <p><strong>Which force caps your margin?</strong><br>Assess all five, then name the one that constrains profitability and explain the mechanism.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Response</h3>
+              <p><strong>What changes the structure?</strong><br>Redraw the boundary and see if the answer flips. Then commit to a response and the evidence that would change it.</p>
+            </div>
+          </div>
+          <div class="box warn closing-callout">
+            <p><strong>Facts before assumptions.</strong> Use the case-year information boundary. A strategy that only works with hindsight is not a strategy.</p>
+          </div>
+          <p class="closing-question">If Disney had never entered streaming,<br>which force would threaten Netflix&rsquo;s profitability instead?</p>
+          <aside class="notes">Ask each team for their industry boundary in one sentence, then their pivot force, then the single response that follows from that choice. The disagreement between teams is the learning.</aside>
+        </section>
+
+        <!-- Simulation introduction -->
+        <section class="closing-slide">
+          <h2>Next: Netflix, 2019 &mdash; the streaming war begins</h2>
+          <p class="closing-lead">You are Netflix&rsquo;s strategy team in late 2019, weeks after Disney+ launches.</p>
+          <div class="box closing-callout">
+            <p><strong>The challenge:</strong> Define the industry boundary, assess all five forces with case-year evidence, and choose the force most likely to constrain streaming profitability. Recommend a response &mdash; and explain how changing the boundary would change your conclusion.</p>
+          </div>
+          <div class="three-col simulation-steps">
+            <div class="card">
+              <h3>1 &middot; Share evidence</h3>
+              <p>Read your role briefing. Consult the <strong>two colleagues</strong> named in your first question; each holds case facts you need.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Assess the forces</h3>
+              <p>Label every claim as <strong>fact or assumption</strong>. Name your pivot force and the mechanism that squeezes margin.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Commit to a response</h3>
+              <p>Recommend one strategic move, state what success looks like, and give the <strong>trigger for reconsideration</strong> &mdash; and what would change if the boundary were drawn differently.</p>
+            </div>
+          </div>
+          <p class="simulation-footnote">Use the case evidence and the fictional planning assumptions in your briefing. No hindsight &mdash; the information boundary is late 2019.</p>
+          <aside class="notes">Teams of four to five with roles; five participants add an integrator. The decision memo must include boundary, five-force assessment with facts vs assumptions, alternatives, recommendation, implementation steps, and unresolved risks. Debrief on whether a studio becoming a streaming competitor changes both rivalry and supplier power.</aside>
+        </section>
+
+
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+    <script><!--narration-->
+      window.NARRATION = {};
+      <!--/narration--></script>
+    <script>
+      document.querySelectorAll('.fig-embed [data-beat]').forEach(function (g) {
+        g.classList.add('fragment');
+        g.setAttribute('data-fragment-index', g.getAttribute('data-beat'));
+      });
+
+      var auto = new URLSearchParams(location.search).get('auto');
+      var fixed = parseInt(auto, 10);
+      var running = auto !== null;
+      document.addEventListener('keydown', function () { running = false; });
+
+      function dwell() {
+        var i = Reveal.getIndices();
+        var key = i.h + ':' + (typeof i.f === 'number' ? i.f : -1);
+        var secs = (window.NARRATION || {})[key];
+        return fixed || (secs ? secs * 1000 : 4000);
+      }
+
+      function tick() {
+        if (!running) return;
+        setTimeout(function () {
+          if (!running) return;
+          var before = JSON.stringify(Reveal.getIndices());
+          Reveal.next();
+          if (JSON.stringify(Reveal.getIndices()) === before) return;
+          tick();
+        }, dwell());
+      }
+
+      Reveal.initialize({ hash: true, slideNumber: true, plugins: [ RevealNotes ] })
+        .then(function () { if (running) tick(); });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Internal Analyses</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+      :root { --ink: #111827; --muted: #4b5563; --line: #d1d5db; --accent: #0f766e; --soft: #f3f4f6; --warn: #b45309; --bad: #b91c1c; }
+      .reveal { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+      .reveal h1, .reveal h2, .reveal h3, .reveal h4 { text-transform: none; letter-spacing: 0; }
+      .reveal h2 { font-size: 1.15em; font-weight: 700; line-height: 1.15; margin-bottom: 0.45em; }
+      .reveal h3 { font-size: 0.72em; color: var(--accent); margin-bottom: 0.35em; }
+      .reveal h4 { font-size: 0.58em; color: var(--muted); margin-bottom: 0.4em; }
+      .reveal p, .reveal li { font-size: 0.48em; line-height: 1.45; color: var(--ink); }
+      .reveal ul { margin: 0.35em 0 0 1.1em; }
+      .reveal li { margin-bottom: 0.35em; }
+      .title-slide h2 { font-size: 1.35em; }
+      .subtitle { color: var(--muted); text-align: center; font-size: 0.5em; }
+      .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; text-align: left; align-items: center; }
+      .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+      .four-col { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: left; }
+      .box { background: var(--soft); border-left: 6px solid var(--accent); padding: 18px 22px; text-align: left; }
+      .box.warn { border-left-color: var(--warn); }
+      .box.bad { border-left-color: var(--bad); }
+      .card { background: var(--soft); border-top: 5px solid var(--accent); padding: 14px 16px; border-radius: 8px; text-align: left; }
+      .card p { font-size: 0.42em; }
+      .card.warn { border-top-color: var(--warn); }
+      .card.bad { border-top-color: var(--bad); }
+      .small { font-size: 0.42em; color: var(--muted); }
+      .fig-embed svg { display: block; margin: 0 auto; width: auto; height: auto; max-width: 100%; max-height: 450px; }
+      .fig-cap { font-size: 0.42em; color: var(--muted); margin-top: 0.55em; }
+      .quote { font-size: 0.72em; font-weight: 600; line-height: 1.3; }
+      .quote .em { color: var(--accent); }
+      .fig-embed .fragment { transition: opacity 0.35s ease; }
+      .reveal .closing-slide .closing-lead { font-size: .60em; color: var(--accent); margin: 0 0 24px; }
+      .closing-slide .three-col { align-items: stretch; }
+      .closing-slide .card h3 { font-size: .56em; }
+      .reveal .closing-slide .card p { font-size: .46em; line-height: 1.5; margin-bottom: 0; }
+      .closing-slide .closing-callout { margin: 22px 0; }
+      .closing-slide .closing-callout p { margin: 0; }
+      .reveal .closing-slide .closing-question { font-size: .58em; font-weight: 600; line-height: 1.4; margin: 22px 0 0; }
+      .reveal .closing-slide .simulation-footnote { font-size: .36em; color: var(--muted); margin: 20px 0 0; }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+
+        <!-- Title -->
+        <section class="title-slide">
+          <h2>Internal Analyses</h2>
+          <p class="subtitle">MENT 4900 &middot; Module 03 &middot; Concept Lecture &middot; Tuesday, November 3</p>
+          <p class="subtitle">Case: Costco, 2020 &middot; Mental model: Value Chain &rarr; VRIO</p>
+          <aside class="notes">Everyone has shopped at a warehouse club. Almost nobody can explain why the membership fee is a moat and not a gimmick. That is the module. Open with: what does Costco actually sell?</aside>
+        </section>
+
+
+        <!-- Hook -->
+        <section>
+          <h2>What does Costco actually sell?</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">The obvious answer: groceries, electronics, furniture, <strong>four-dollar rotisserie chickens.</strong></li>
+                <li class="fragment fade-up">But a warehouse club that caps its markup at <strong>roughly 14 percent</strong> and still earns industry-leading returns is not in the margin business. It is in the <strong>membership business.</strong></li>
+                <li class="fragment fade-up">Here is the uncomfortable question: if the model is so simple &mdash; low prices plus a membership fee &mdash; <strong>why doesn&rsquo;t every retailer just copy it?</strong></li>
+              </ul>
+            </div>
+            <div class="box fragment fade-up">
+              <h3>What to leave with today</h3>
+              <p><strong>A competitive advantage is a system of connected activities, not a single clever move.</strong></p>
+              <p class="small">The Value Chain maps which connected activities create value; VRIO asks what prevents imitation. The membership fee only works because the system around it works.</p>
+            </div>
+          </div>
+          <aside class="notes">Let them answer &ldquo;what does Costco sell?&rdquo; first. The pivot &mdash; they sell membership, and the merchandise is the marketing &mdash; is the hook that carries the module.</aside>
+        </section>
+
+        <!-- Story -->
+        <section>
+          <h2>The system nobody can copy one piece at a time</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">Costco keeps a deliberately <strong>limited assortment</strong> &mdash; a few thousand SKUs, not tens of thousands. Fewer SKUs means bigger purchase volumes per item and brutal buying power.</li>
+                <li class="fragment fade-up">That buying power funds the <strong>low prices</strong> that keep members loyal. Loyal members renew their <strong>membership fees</strong>, which fund the reinvestment &mdash; and the fees, not the markup, are where the profit lives.</li>
+                <li class="fragment fade-up">Suppliers tolerate thin margins because <strong>Costco&rsquo;s volume and trust</strong> sell more units than anyone else can. Each link feeds the next.</li>
+              </ul>
+            </div>
+            <div class="box warn fragment fade-up">
+              <h3>Notice what is missing</h3>
+              <p>There is no single &ldquo;secret.&rdquo; The membership fee is not a pricing trick &mdash; it is the <strong>capstone of a loop</strong>: limited assortment &rarr; purchasing scale &rarr; low prices &rarr; loyalty &rarr; fees &rarr; reinvestment. Copy any one link and the loop still does not spin.</p>
+              <p class="small">That is why a competitor copying only the membership fee would fail. <em>The fee is worth something only when the system delivers the value.</em></p>
+            </div>
+          </div>
+          <aside class="notes">Trace the loop on the board while you talk. The class will instinctively name &ldquo;low prices&rdquo; as the advantage. Push: low prices are an output of the system, not a resource. The advantage is the system itself.</aside>
+        </section>
+
+        <!-- Rule one -->
+        <section>
+          <h2>Rule one: the Value Chain tells you what is connected</h2>
+          <p class="quote fragment fade-up">Do not list departments. <span class="em">Map the activities that reinforce one another.</span></p>
+          <div class="three-col">
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Inbound &amp; purchasing</h3><p><strong>Scale + supplier relationships:</strong> few SKUs, huge volume, suppliers who depend on Costco.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Operations</h3><p><strong>Warehouse format + limited assortment:</strong> no frills, high turnover, low cost to serve.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Marketing &amp; service</h3><p><strong>Membership model + treasure hunt:</strong> the fee is the marketing, the surprise is the service.</p></div>
+          </div>
+          <div class="box fragment fade-up" data-fragment-index="2" style="margin-top: 20px;">
+            <p>Ask of every activity: <strong>does this make another activity more valuable?</strong> If the answer is no, it is probably not part of the advantage &mdash; it is just an activity.</p>
+          </div>
+          <aside class="notes">Pick three activities that visibly reinforce each other &mdash; the module prompt asks for exactly three. Do not let a team hand you a grocery list of everything Costco does; connection is the criterion.</aside>
+        </section>
+
+        <!-- Rule two -->
+        <section>
+          <h2>Rule two: VRIO asks the four questions that separate strength from moat</h2>
+          <div class="four-col">
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Valuable?</h3><p>Does it capture value or fend off threats? The system <strong>lowers prices and raises loyalty</strong> &mdash; yes.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>Rare?</h3><p>Is it scarce among competitors? A <strong>renewal rate above 90 percent</strong> at that scale is genuinely rare.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="2"><h3>Costly to imitate?</h3><p>Could a rival rebuild it? Copying needs <strong>decades of supplier trust and a culture of thrift</strong> &mdash; very costly.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="2"><h3>Organized?</h3><p>Is the firm set up to exploit it? Costco&rsquo;s <strong>compensation, real estate, and buying organization</strong> all point at the model.</p></div>
+          </div>
+          <div class="box warn fragment fade-up" data-fragment-index="3" style="margin-top: 20px;">
+            <p>The trap: a capability can be valuable and rare and <strong>still be imitated</strong> if it lives in one activity. VRIO bites hardest when you apply it to the <strong>system</strong>, not to the membership fee alone.</p>
+          </div>
+          <aside class="notes">Run the four questions on &ldquo;the membership system&rdquo; and then on &ldquo;the membership fee.&rdquo; The fee fails the costly-to-imitate test instantly; the system passes. That contrast is the rule.</aside>
+        </section>
+
+        <!-- Rule three -->
+        <section>
+          <h2>Rule three: test imitation before you claim a moat</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">Say a rival copies the membership fee: same $60 charge, same door. <strong>What happens next?</strong></li>
+                <li class="fragment fade-up">Without the purchasing scale, the prices are not as low. Without the low prices, the fee feels like a tax. Without loyalty, suppliers have no reason to give better terms. <strong>The copied fee collapses on its own.</strong></li>
+                <li class="fragment fade-up">The imitation test is the cleanest proof that the advantage lives <strong>in the connections, not the parts.</strong></li>
+              </ul>
+            </div>
+            <div class="box bad fragment fade-up">
+              <h3>The evidence that would change your mind</h3>
+              <p>Ask what would actually break the loop: <strong>a supplier choosing exclusivity elsewhere, a rival building equal purchasing scale, a generational shift away from bulk buying.</strong> If you cannot name what breaks it, you do not understand it.</p>
+              <p class="small">A real moat survives a thought experiment; a slogan does not.</p>
+            </div>
+          </div>
+          <aside class="notes">This slide is the bridge to the simulation&rsquo;s central question. Do not let them stop at &ldquo;the fee is easy to copy, so Costco is weak&rdquo; &mdash; the fee is easy to copy, the system is not, and the fee only works inside the system.</aside>
+        </section>
+
+        <!-- Figure -->
+        <section>
+          <h2>The mental model &mdash; the loop, then the four questions</h2>
+          <div class="fig-embed" role="img" aria-label="A value-chain loop for Costco: limited assortment to purchasing scale to low prices to member loyalty to membership fees to reinvestment, and below it the VRIO questions — valuable, rare, costly to imitate, organized — with the conclusion that copying only the membership fee cannot reproduce the advantage"><!--fig:Costco_Value_Chain_VRIO-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 1128.0 706.0" width="1128" height="706" font-family="Segoe Print, Comic Sans MS, Bradley Hand, cursive">
+<defs><marker id="ah-Costco_Value_Chain_VRIO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e1e1e"/></marker></defs>
+<g data-beat="1"><rect x="56.00" y="52.00" width="180.00" height="112.00" rx="16.0" ry="16.0" fill="#e6fffa" stroke="#0f766e" stroke-width="2"/></g>
+<g data-beat="1"><text x="146.00" y="80.30" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="146.00">LIMITED</tspan><tspan x="146.00" dy="20.00">ASSORTMENT</tspan><tspan x="146.00" dy="20.00">few SKUs</tspan><tspan x="146.00" dy="20.00">huge volume</tspan></text></g>
+<g data-beat="2"><path d="M 242.00,108.00 L 300.00,108.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Costco_Value_Chain_VRIO)"/></g>
+<g data-beat="2"><rect x="304.00" y="52.00" width="180.00" height="112.00" rx="16.0" ry="16.0" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/></g>
+<g data-beat="2"><text x="394.00" y="80.30" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="394.00">PURCHASING</tspan><tspan x="394.00" dy="20.00">SCALE</tspan><tspan x="394.00" dy="20.00">supplier terms</tspan><tspan x="394.00" dy="20.00">follow volume</tspan></text></g>
+<g data-beat="3"><path d="M 490.00,108.00 L 548.00,108.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Costco_Value_Chain_VRIO)"/></g>
+<g data-beat="3"><rect x="552.00" y="52.00" width="180.00" height="112.00" rx="16.0" ry="16.0" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/></g>
+<g data-beat="3"><text x="642.00" y="80.30" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="642.00">LOW PRICES</tspan><tspan x="642.00" dy="20.00">markup capped</tspan><tspan x="642.00" dy="20.00">~14 percent</tspan><tspan x="642.00" dy="20.00">on most goods</tspan></text></g>
+<g data-beat="4"><path d="M 738.00,108.00 L 796.00,108.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Costco_Value_Chain_VRIO)"/></g>
+<g data-beat="4"><rect x="800.00" y="52.00" width="180.00" height="112.00" rx="16.0" ry="16.0" fill="#fff4e6" stroke="#b45309" stroke-width="2"/></g>
+<g data-beat="4"><text x="890.00" y="80.30" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="890.00">MEMBER</tspan><tspan x="890.00" dy="20.00">LOYALTY</tspan><tspan x="890.00" dy="20.00">renewal above</tspan><tspan x="890.00" dy="20.00">90 percent</tspan></text></g>
+<g data-beat="5"><path d="M 986.00,108.00 L 1044.00,108.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Costco_Value_Chain_VRIO)"/></g>
+<g data-beat="5"><rect x="1048.00" y="52.00" width="112.00" height="112.00" rx="16.0" ry="16.0" fill="#f3f0ff" stroke="#6741d9" stroke-width="2"/></g>
+<g data-beat="5"><text x="1104.00" y="80.30" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="1104.00">MEMBERSHIP</tspan><tspan x="1104.00" dy="20.00">FEES</tspan><tspan x="1104.00" dy="20.00">profit engine</tspan><tspan x="1104.00" dy="20.00">funds reinvestment</tspan></text></g>
+<g data-beat="6"><path d="M 1104.00,170.00 L 1104.00,240.00 L 146.00,240.00 L 146.00,170.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-Costco_Value_Chain_VRIO)"/></g>
+<g data-beat="6"><text x="625.00" y="232.00" font-size="15" fill="#4b5563" text-anchor="middle">the loop closes: fees fund the assortment that feeds the scale</text></g>
+<g data-beat="7"><rect x="56.00" y="264.00" width="1016.00" height="52.00" rx="14.5" ry="14.5" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/></g>
+<g data-beat="7"><text x="564.00" y="284.70" font-size="17" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">NOW TEST THE SYSTEM WITH VRIO —</tspan><tspan x="564.00" dy="21.25">copy the fee alone and the loop does not spin.</tspan></text></g>
+<g data-beat="8"><rect x="56.00" y="336.00" width="234.00" height="96.00" rx="14.5" ry="14.5" fill="#e6fffa" stroke="#0f766e" stroke-width="2"/></g>
+<g data-beat="8"><text x="173.00" y="362.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="173.00">VALUABLE?</tspan><tspan x="173.00" dy="18.75">lowers prices,</tspan><tspan x="173.00" dy="18.75">raises loyalty — yes</tspan></text></g>
+<g data-beat="9"><rect x="306.00" y="336.00" width="234.00" height="96.00" rx="14.5" ry="14.5" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/></g>
+<g data-beat="9"><text x="423.00" y="362.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="423.00">RARE?</tspan><tspan x="423.00" dy="18.75">renewal &gt; 90%</tspan><tspan x="423.00" dy="18.75">at that scale — rare</tspan></text></g>
+<g data-beat="10"><rect x="556.00" y="336.00" width="234.00" height="96.00" rx="14.5" ry="14.5" fill="#fff4e6" stroke="#b45309" stroke-width="2"/></g>
+<g data-beat="10"><text x="673.00" y="362.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="673.00">COSTLY TO</tspan><tspan x="673.00" dy="18.75">IMITATE?</tspan><tspan x="673.00" dy="18.75">years of trust</tspan><tspan x="673.00" dy="18.75">and a thrift culture</tspan></text></g>
+<g data-beat="11"><rect x="806.00" y="336.00" width="234.00" height="96.00" rx="14.5" ry="14.5" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/></g>
+<g data-beat="11"><text x="923.00" y="362.30" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="923.00">ORGANIZED?</tspan><tspan x="923.00" dy="18.75">compensation, real estate,</tspan><tspan x="923.00" dy="18.75">buying all align</tspan></text></g>
+<g data-beat="12"><rect x="56.00" y="452.00" width="1016.00" height="58.00" rx="14.5" ry="14.5" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/></g>
+<g data-beat="12"><text x="564.00" y="474.70" font-size="18" fill="#1e1e1e" text-anchor="middle"><tspan x="564.00">THE FEE IS EASY TO COPY. THE SYSTEM IS NOT.</tspan><tspan x="564.00" dy="22.50">advantage lives in the connections, not the parts.</tspan></text></g>
+<g data-beat="12"><text x="564.00" y="541.40" font-size="16" fill="#4b5563" text-anchor="middle"><tspan x="564.00">What would break the loop? Name it before you claim the moat.</tspan></text></g>
+</svg>
+<!--/fig:Costco_Value_Chain_VRIO--></div>
+          <p class="fig-cap fragment fade-up" data-fragment-index="99">Map the loop first, then run VRIO on the <strong>system</strong> &mdash; never on a single activity in isolation.</p>
+          <aside class="notes">Beats 1&ndash;6 build the loop and close it. Beat 7 is the pivot to VRIO. Beats 8&ndash;11 run the four questions on the system. Beat 12 is the thesis: copy the fee, the loop does not spin.</aside>
+        </section>
+
+        <!-- Key takeaway -->
+        <section class="closing-slide">
+          <h2>Key takeaway</h2>
+          <p class="closing-lead">Advantage is a system of connected activities &mdash; find the loop, then test the imitation.</p>
+          <div class="three-col">
+            <div class="card">
+              <h3>1 &middot; Map the loop</h3>
+              <p><strong>Which activities reinforce each other?</strong><br>Choose three that visibly feed one another on the Value Chain.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Run VRIO</h3>
+              <p><strong>Why can&rsquo;t they copy it?</strong><br>Valuable, rare, costly to imitate, organized &mdash; applied to the system, not the part.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Test imitation</h3>
+              <p><strong>What breaks the loop?</strong><br>Copy one piece and watch it fail; name the evidence that would change your mind.</p>
+            </div>
+          </div>
+          <div class="box warn closing-callout">
+            <p><strong>Membership is a symptom of the system, not the system itself.</strong> Copying the fee without the loop is a tax without the treasure hunt.</p>
+          </div>
+          <p class="closing-question">If a rival copied Costco&rsquo;s membership fee tomorrow,<br>what would happen to their business &mdash; and why?</p>
+          <aside class="notes">Send the class home with the loop drawing. Ask each team to name its own venture&rsquo;s three reinforcing activities before the simulation &mdash; the simulation then asks the same question about Costco with real case evidence.</aside>
+        </section>
+
+        <!-- Simulation introduction -->
+        <section class="closing-slide">
+          <h2>Next: Costco, 2020 &mdash; what makes the system hard to replicate?</h2>
+          <p class="closing-lead">You are Costco&rsquo;s strategy team in 2020, defending the model against copycats.</p>
+          <div class="box closing-callout">
+            <p><strong>The challenge:</strong> Map three mutually reinforcing value-chain activities. Use all four VRIO questions to assess one underlying capability &mdash; then evaluate what would happen if a competitor copied only the membership fee.</p>
+          </div>
+          <div class="three-col simulation-steps">
+            <div class="card">
+              <h3>1 &middot; Share evidence</h3>
+              <p>Read your role briefing. Consult the <strong>two colleagues</strong> named in your first question; each holds case facts you need.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Map and assess</h3>
+              <p>Trace the loop, pick three reinforcing activities, and run the <strong>four VRIO questions</strong> on one capability.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Run the imitation test</h3>
+              <p>Simulate a competitor copying <strong>only the membership fee</strong>. State the mechanism by which the copy collapses &mdash; or survives.</p>
+            </div>
+          </div>
+          <p class="simulation-footnote">Use the case evidence and the fictional planning assumptions in your briefing. The information boundary is 2020.</p>
+          <aside class="notes">Teams of four to five with roles; five participants add an integrator. The decision memo must include the three reinforcing activities, a full VRIO on one capability, the imitation thought experiment, implementation steps, and unresolved risks. Debrief on whether copying the fee alone reproduces the advantage.</aside>
+        </section>
+
+
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+    <script><!--narration-->
+      window.NARRATION = {};
+      <!--/narration--></script>
+    <script>
+      document.querySelectorAll('.fig-embed [data-beat]').forEach(function (g) {
+        g.classList.add('fragment');
+        g.setAttribute('data-fragment-index', g.getAttribute('data-beat'));
+      });
+
+      var auto = new URLSearchParams(location.search).get('auto');
+      var fixed = parseInt(auto, 10);
+      var running = auto !== null;
+      document.addEventListener('keydown', function () { running = false; });
+
+      function dwell() {
+        var i = Reveal.getIndices();
+        var key = i.h + ':' + (typeof i.f === 'number' ? i.f : -1);
+        var secs = (window.NARRATION || {})[key];
+        return fixed || (secs ? secs * 1000 : 4000);
+      }
+
+      function tick() {
+        if (!running) return;
+        setTimeout(function () {
+          if (!running) return;
+          var before = JSON.stringify(Reveal.getIndices());
+          Reveal.next();
+          if (JSON.stringify(Reveal.getIndices()) === before) return;
+          tick();
+        }, dwell());
+      }
+
+      Reveal.initialize({ hash: true, slideNumber: true, plugins: [ RevealNotes ] })
+        .then(function () { if (running) tick(); });
+    </script>
+  </body>
+</html>

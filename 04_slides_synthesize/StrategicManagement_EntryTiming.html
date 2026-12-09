@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Entry Timing: Synthesize Strategy</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+      :root { --ink: #111827; --muted: #4b5563; --line: #d1d5db; --accent: #0f766e; --soft: #f3f4f6; --warn: #b45309; --bad: #b91c1c; }
+      .reveal { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+      .reveal h1, .reveal h2, .reveal h3, .reveal h4 { text-transform: none; letter-spacing: 0; }
+      .reveal h2 { font-size: 1.15em; font-weight: 700; line-height: 1.15; margin-bottom: 0.45em; }
+      .reveal h3 { font-size: 0.72em; color: var(--accent); margin-bottom: 0.35em; }
+      .reveal h4 { font-size: 0.58em; color: var(--muted); margin-bottom: 0.4em; }
+      .reveal p, .reveal li { font-size: 0.48em; line-height: 1.45; color: var(--ink); }
+      .reveal ul { margin: 0.35em 0 0 1.1em; }
+      .reveal li { margin-bottom: 0.35em; }
+      .title-slide h2 { font-size: 1.35em; }
+      .subtitle { color: var(--muted); text-align: center; font-size: 0.5em; }
+      .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; text-align: left; align-items: center; }
+      .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+      .four-col { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: left; }
+      .box { background: var(--soft); border-left: 6px solid var(--accent); padding: 18px 22px; text-align: left; }
+      .box.warn { border-left-color: var(--warn); }
+      .box.bad { border-left-color: var(--bad); }
+      .card { background: var(--soft); border-top: 5px solid var(--accent); padding: 14px 16px; border-radius: 8px; text-align: left; }
+      .card p { font-size: 0.42em; }
+      .card.warn { border-top-color: var(--warn); }
+      .card.bad { border-top-color: var(--bad); }
+      .small { font-size: 0.42em; color: var(--muted); }
+      .fig-embed svg { display: block; margin: 0 auto; width: auto; height: auto; max-width: 100%; max-height: 450px; }
+      .fig-cap { font-size: 0.42em; color: var(--muted); margin-top: 0.55em; }
+      .quote { font-size: 0.72em; font-weight: 600; line-height: 1.3; }
+      .quote .em { color: var(--accent); }
+      .fig-embed .fragment { transition: opacity 0.35s ease; }
+      .reveal .closing-slide .closing-lead { font-size: .60em; color: var(--accent); margin: 0 0 24px; }
+      .closing-slide .three-col { align-items: stretch; }
+      .closing-slide .card h3 { font-size: .56em; }
+      .reveal .closing-slide .card p { font-size: .46em; line-height: 1.5; margin-bottom: 0; }
+      .closing-slide .closing-callout { margin: 22px 0; }
+      .closing-slide .closing-callout p { margin: 0; }
+      .reveal .closing-slide .closing-question { font-size: .58em; font-weight: 600; line-height: 1.4; margin: 22px 0 0; }
+      .reveal .closing-slide .simulation-footnote { font-size: .36em; color: var(--muted); margin: 20px 0 0; }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+
+        <!-- Title -->
+        <section class="title-slide">
+          <h2>Entry Timing: When to Make Your Move</h2>
+          <p class="subtitle">MENT 4900 &middot; Module 04 &middot; Synthesize Strategy &middot; Spring 2027</p>
+          <p class="subtitle">Case: Amazon 2017 &middot; Mental model: SWOT &rarr; strategic issue &rarr; alternatives &rarr; choice</p>
+          <aside class="notes">Timing sounds like a calendar problem. It is a judgment problem: given what we know about our capabilities and environment, when &mdash; and how &mdash; do we move? Open by asking who has waited too long, and who moved too early.</aside>
+        </section>
+
+
+        <!-- Hook -->
+        <section>
+          <h2>The right strategy, six months too late</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">A team drafts the perfect plan &mdash; the right market, the right product. They file it, refine it, and wait for certainty.</li>
+                <li class="fragment fade-up">Six months later the window has moved: a competitor entered, a channel closed, <strong>the plan is now right and useless.</strong></li>
+                <li class="fragment fade-up">Timing is not found on the calendar. It is the output of a <strong>synthesis</strong> &mdash; what your environment allows, what your capabilities support, and what you choose to do.</li>
+              </ul>
+            </div>
+            <div class="box fragment fade-up">
+              <h3>What to leave with today</h3>
+              <p><strong>A strategic choice needs three parts:</strong> the issue, the alternatives, and the criteria for choosing.</p>
+              <p class="small">And one honest sentence: the assumption that, if false, would reverse the choice.</p>
+            </div>
+          </div>
+          <aside class="notes">Use the room: someone moved early and someone waited. Both are data points. The framework makes the difference between "lucky timing" and "chosen timing."</aside>
+        </section>
+
+        <!-- Story -->
+        <section>
+          <h2>Amazon&rsquo;s grocery moment</h2>
+          <div class="two-col">
+            <div>
+              <ul>
+                <li class="fragment fade-up">By 2017 Amazon had moved beyond retail into <strong>AWS, devices, logistics, media, and physical stores</strong>. Grocery was the one category it kept failing to crack organically.</li>
+                <li class="fragment fade-up">The strategic issue: how does Amazon enter fresh groceries &mdash; a category with thin margins, perishable supply chains, and entrenched local rivals?</li>
+                <li class="fragment fade-up">Three alternatives emerged: <strong>acquire Whole Foods, build grocery operations internally, or partner with a grocer.</strong> Same ambition, very different firms.</li>
+              </ul>
+            </div>
+            <div class="box warn fragment fade-up">
+              <h3>The synthesis in one line</h3>
+              <p><strong>Capabilities:</strong> logistics, data, and distribution muscle. <strong>Environment:</strong> a fragmented grocery industry with a premium organic chain available. <strong>Choice:</strong> buy the capability that would take a decade to build.</p>
+              <p class="small">SWOT is not a wall of bullets. It is evidence organized to force a decision &mdash; and to expose the assumption that could invalidate it.</p>
+            </div>
+          </div>
+          <aside class="notes">Then press on the assumption: the whole recommendation rested on Whole Foods' premium positioning surviving inside Amazon's price-driven culture. Naming that assumption is what made the choice a strategy and not a story.</aside>
+        </section>
+
+        <!-- Rule one -->
+        <section>
+          <h2>Rule one: a choice is not a strategy until it can be reversed</h2>
+          <p class="quote fragment fade-up">Pick among alternatives with <span class="em">explicit criteria</span>, and state the <span class="em">assumption</span> that would invalidate the pick.</p>
+          <div class="two-col" style="margin-top: 22px;">
+            <div class="box bad fragment fade-up"><p>If the timing is driven by <strong>momentum or fear</strong> &mdash; "everyone is doing it" &mdash; there is no criterion to inspect and no way to learn from the result.</p></div>
+            <div class="box warn fragment fade-up"><p>If you <strong>only compare the option you like</strong> against straw men, you will never see the assumption that breaks your plan.</p></div>
+          </div>
+          <p class="small fragment fade-up">Use a TOWS matrix to generate options from the four corners &mdash; strengths-to-opportunities, weaknesses-to-threats &mdash; before you settle on your favorite.</p>
+          <aside class="notes">The discipline: each alternative must be described fairly, scored on the same criteria, and then the winner must come with a "what would have to be false" statement.</aside>
+        </section>
+
+        <!-- How to read it -->
+        <section>
+          <h2>How to read it &mdash; synthesize in four moves</h2>
+          <div class="four-col">
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>1 &middot; SWOT</h3><p>External opportunities and threats. Internal strengths and weaknesses. <strong>Evidence, not adjectives.</strong></p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>2 &middot; Issue</h3><p>Frame the strategic issue in one sentence. <strong>What are we deciding, and for whom?</strong></p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>3 &middot; Alternatives</h3><p>Generate options with a <strong>TOWS matrix</strong>. Acquire, build, partner &mdash; each described fairly.</p></div>
+            <div class="card fragment fade-up" data-fragment-index="1"><h3>4 &middot; Choose</h3><p>Score on explicit criteria. Name the <strong>assumption that could reverse the choice.</strong></p></div>
+          </div>
+          <div class="box fragment fade-up" data-fragment-index="2" style="margin-top: 20px;">
+            <p>Timing lives in moves 3&ndash;4: <strong>the window is a fact about the environment; the moment is a judgment about your readiness.</strong></p>
+          </div>
+          <aside class="notes">The four moves compress into the session. Most teams rush to their favorite option; force them through the TOWS generation step first.</aside>
+        </section>
+
+        <!-- Figure -->
+        <section>
+          <h2>The mental model &mdash; SWOT and the choice</h2>
+          <div class="fig-embed" role="img" aria-label="A SWOT matrix with strengths weaknesses opportunities threats feeding a choice box, and a stated assumption that could reverse it"><!--fig:SWOT_Choice-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 1128.0 706.0" width="1128" height="706" font-family="Segoe Print, Comic Sans MS, Bradley Hand, cursive">
+<defs><marker id="ah-SWOT_Choice" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e1e1e"/></marker></defs>
+<g data-beat="1"><rect x="40.00" y="60.00" width="500.00" height="160.00" rx="16.0" ry="16.0" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/></g>
+<g data-beat="1"><text x="290.00" y="100.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="290.00">EXTERNAL — opportunities (O)</tspan><tspan x="290.00" dy="23.75">fragmented grocery, organic demand,</tspan><tspan x="290.00" dy="23.75">a premium chain available</tspan></text></g>
+<g data-beat="2"><rect x="588.00" y="60.00" width="500.00" height="160.00" rx="16.0" ry="16.0" fill="#fff4e6" stroke="#b45309" stroke-width="2"/></g>
+<g data-beat="2"><text x="838.00" y="100.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="838.00">EXTERNAL — threats (T)</tspan><tspan x="838.00" dy="23.75">thin margins, perishable supply chains,</tspan><tspan x="838.00" dy="23.75">entrenched local rivals</tspan></text></g>
+<g data-beat="3"><rect x="40.00" y="290.00" width="500.00" height="160.00" rx="16.0" ry="16.0" fill="#e6fffa" stroke="#0f766e" stroke-width="2"/></g>
+<g data-beat="3"><text x="290.00" y="330.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="290.00">INTERNAL — strengths (S)</tspan><tspan x="290.00" dy="23.75">logistics, data, distribution,</tspan><tspan x="290.00" dy="23.75">integration discipline</tspan></text></g>
+<g data-beat="4"><rect x="588.00" y="290.00" width="500.00" height="160.00" rx="16.0" ry="16.0" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/></g>
+<g data-beat="4"><text x="838.00" y="330.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="838.00">INTERNAL — weaknesses (W)</tspan><tspan x="838.00" dy="23.75">no fresh-grocery playbook,</tspan><tspan x="838.00" dy="23.75">price-driven culture</tspan></text></g>
+<g data-beat="5"><path d="M 540.00,140.00 C 610.00,100.00 610.00,210.00 588.00,140.00" fill="none" stroke="#4b5563" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g data-beat="5"><path d="M 350.00,450.00 C 350.00,540.00 560.00,540.00 560.00,540.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-SWOT_Choice)"/></g>
+<g data-beat="5"><path d="M 760.00,450.00 C 760.00,540.00 560.00,540.00 560.00,540.00" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-SWOT_Choice)"/></g>
+<g data-beat="5"><rect x="120.00" y="536.00" width="880.00" height="110.00" rx="16.0" ry="16.0" fill="#f8f9fa" stroke="#111827" stroke-width="2"/></g>
+<g data-beat="5"><text x="560.00" y="572.00" font-size="19" fill="#1e1e1e" text-anchor="middle"><tspan x="560.00">THE CHOICE — acquire, build, or partner</tspan><tspan x="560.00" dy="23.75">scored on explicit criteria,</tspan><tspan x="560.00" dy="23.75">with the assumption that could reverse it</tspan></text></g>
+</svg>
+<!--/fig:SWOT_Choice--></div>
+          <p class="fig-cap fragment fade-up" data-fragment-index="99">SWOT is organized evidence for a decision &mdash; <strong>not a deliverable to admire.</strong></p>
+          <aside class="notes">Beats 1&ndash;4 reveal the four corners; beat 5 funnels them into the choice box. Amazon chose acquisition because the capability would have taken a decade to build.</aside>
+        </section>
+
+        <!-- Key takeaway -->
+        <section class="closing-slide">
+          <h2>Key takeaway</h2>
+          <p class="closing-lead">Know your window before you pick your move.</p>
+          <div class="three-col">
+            <div class="card">
+              <h3>1 &middot; Frame</h3>
+              <p><strong>Name the issue.</strong><br>A strategic issue is a decision, not a symptom: what are we choosing, and for whom?</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Compare</h3>
+              <p><strong>Generate real alternatives.</strong><br>Use TOWS, describe each fairly, score them on the same criteria.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Commit</h3>
+              <p><strong>State the reversing assumption.</strong><br>Your timing is only defensible if you know what would make it wrong.</p>
+            </div>
+          </div>
+          <div class="box warn closing-callout">
+            <p><strong>Acquire, build, and partner are three different firms.</strong> The same ambition becomes a different strategy depending on which path you choose &mdash; and when you choose it.</p>
+          </div>
+          <p class="closing-question">What assumption, if false,<br>would make your timing wrong?</p>
+          <aside class="notes">Return to Amazon: the recommendation depended on Whole Foods' premium positioning surviving inside Amazon's culture. The honest sentence is what converts a recommendation into a strategy.</aside>
+        </section>
+
+        <!-- Simulation introduction -->
+        <section class="closing-slide">
+          <h2>Next: Amazon Enters Grocery</h2>
+          <p class="closing-lead">You are Amazon&rsquo;s leadership team in 2017, choosing how &mdash; and when &mdash; to enter fresh groceries.</p>
+          <div class="box closing-callout">
+            <p><strong>The challenge:</strong> Frame the strategic issue behind the grocery expansion, compare acquiring Whole Foods, building operations internally, and partnering with a grocer &mdash; then select a strategy with explicit criteria and state the assumption that could reverse it.</p>
+          </div>
+          <div class="three-col simulation-steps">
+            <div class="card">
+              <h3>1 &middot; Share evidence</h3>
+              <p>Read your role briefing. Consult the <strong>two colleagues</strong> named in your first question; each holds information you need.</p>
+            </div>
+            <div class="card">
+              <h3>2 &middot; Coordinate choices</h3>
+              <p>The <strong>CFO, CMO, COO, and CTO</strong> make recommendations. Explain the evidence, trade-off, and criterion behind yours.</p>
+            </div>
+            <div class="card">
+              <h3>3 &middot; Set priorities</h3>
+              <p>Share recommendations in team chat. The <strong>CEO ranks the four questions</strong> and explains the first priority using the SWOT&ndash;choice framework.</p>
+            </div>
+          </div>
+          <p class="simulation-footnote">Use the case evidence and the fictional planning assumptions in your briefing.</p>
+          <aside class="notes">The case uses Amazon's 2017 expansion into grocery and the Whole Foods acquisition. Briefings add clearly labeled fictional management assumptions. The CEO receives no private briefing, so recommendations must travel through team chat. The CEO's reason should name the chosen option, the explicit criteria, and the assumption that could reverse it.</aside>
+        </section>
+
+
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+    <script><!--narration-->
+      window.NARRATION = {};
+      <!--/narration--></script>
+    <script>
+      document.querySelectorAll('.fig-embed [data-beat]').forEach(function (g) {
+        g.classList.add('fragment');
+        g.setAttribute('data-fragment-index', g.getAttribute('data-beat'));
+      });
+
+      var auto = new URLSearchParams(location.search).get('auto');
+      var fixed = parseInt(auto, 10);
+      var running = auto !== null;
+      document.addEventListener('keydown', function () { running = false; });
+
+      function dwell() {
+        var i = Reveal.getIndices();
+        var key = i.h + ':' + (typeof i.f === 'number' ? i.f : -1);
+        var secs = (window.NARRATION || {})[key];
+        return fixed || (secs ? secs * 1000 : 4000);
+      }
+
+      function tick() {
+        if (!running) return;
+        setTimeout(function () {
+          if (!running) return;
+          var before = JSON.stringify(Reveal.getIndices());
+          Reveal.next();
+          if (JSON.stringify(Reveal.getIndices()) === before) return;
+          tick();
+        }, dwell());
+      }
+
+      Reveal.initialize({ hash: true, slideNumber: true, plugins: [ RevealNotes ] })
+        .then(function () { if (running) tick(); });
+    </script>
+  </body>
+</html>
