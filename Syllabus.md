@@ -90,157 +90,157 @@ Work is due on Monday, Wednesday, and Friday.
 
 ### Week 1: Module 0: Start the class
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Jan 18 | No class | No class. Nothing due. | It is Martin Luther King Jr. Day. |  |
-| Tue | Jan 19 | 🏫 **In person** | **Course overview** | We meet. You learn how the class works. |  |
-| Wed | Jan 20 | Free day | Nothing due. |  |  |
-| Thu | Jan 21 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Unit Economics** | You try the online simulation for the first time. |  |
-| Fri | Jan 22 | **DUE** | **Introduction** | Tell us who you are. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Jan 18 | No class | No class. Nothing due. |  |
+| Tue | Jan 19 | 🏫 **In person** | **Course overview** |  |
+| Wed | Jan 20 | Free day | Nothing due. |  |
+| Thu | Jan 21 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Unit Economics** |  |
+| Fri | Jan 22 | **DUE** | **Introduction** |  |
 
 ### Week 2: Module 1: How well is a company doing?
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Jan 25 | **DUE** | **Blog Commenting** | Textbook Chapter 1 and Chapter 2 |  |
-| Tue | Jan 26 | 🏫 **In person** | **How well is a company doing?** | Big question: How well are we doing? Next to who? Can it last?<br>The real goal is to find what helps a company win. The tool just helps us look. | Balanced Scorecard and benchmarks |
-| Wed | Jan 27 | **DUE** | **Simulation Reflection Unit Economics** | Post a comment on the class blog. |  |
-| Thu | Jan 28 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: NVIDIA** | Play the NVIDIA case with your team. |  |
-| Fri | Jan 29 | **DUE** | **Simulation Participation NVIDIA** | Write what you learned this week. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Jan 25 | **DUE** | **Blog Commenting** |  |
+| Tue | Jan 26 | 🏫 **In person** | **How well is a company doing?** | Balanced Scorecard and benchmarks |
+| Wed | Jan 27 | **DUE** | **Simulation Reflection Unit Economics** |  |
+| Thu | Jan 28 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: NVIDIA** |  |
+| Fri | Jan 29 | **DUE** | **Simulation Participation NVIDIA** |  |
 
 ### Week 3: Module 2: Look outside the company
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Feb 1 | **DUE** | **Blog Commenting** | Textbook Chapter 3 |  |
-| Tue | Feb 2 | 🏫 **In person** | **Look outside the company** | Big question: Who gets the money in this business?<br>Use PESTEL to see the big world around it. | Porter's Five Forces (and PESTEL) |
-| Wed | Feb 3 | **DUE** | **Simulation Reflection NVIDIA** | Which force is the biggest threat to streaming profit? A film studio can start its own streaming app. How does that change the fight between rivals? How does it change the power of those who sell shows? |  |
-| Thu | Feb 4 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Netflix** | Play the Netflix case with your team. |  |
-| Fri | Feb 5 | **DUE** | **Simulation Participation Netflix** | Write what you learned this week. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Feb 1 | **DUE** | **Blog Commenting** |  |
+| Tue | Feb 2 | 🏫 **In person** | **Look outside the company** | Porter's Five Forces (and PESTEL) |
+| Wed | Feb 3 | **DUE** | **Simulation Reflection NVIDIA** |  |
+| Thu | Feb 4 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Netflix** |  |
+| Fri | Feb 5 | **DUE** | **Simulation Participation Netflix** |  |
 
 ### Week 4: Module 3: Look inside the company
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Feb 8 | **DUE** | **Blog Commenting** | Textbook Chapter 4 |  |
-| Tue | Feb 9 | 🏫 **In person** | **Look inside the company** | Big question: Which linked jobs make value? What stops others from copying them? | Value Chain, then VRIO |
-| Wed | Feb 10 | **DUE** | **Simulation Reflection Netflix** | Find three things Costco does that help each other. Then use VRIO to test one of its strengths. If a store copied only the member fee, would it win like Costco? Why or why not? |  |
-| Thu | Feb 11 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Costco** | Play the Costco case with your team. |  |
-| Fri | Feb 12 | **DUE** | **Simulation Participation Costco** | Write what you learned this week. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Feb 8 | **DUE** | **Blog Commenting** |  |
+| Tue | Feb 9 | 🏫 **In person** | **Look inside the company** | Value Chain, then VRIO |
+| Wed | Feb 10 | **DUE** | **Simulation Reflection Netflix** |  |
+| Thu | Feb 11 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Costco** |  |
+| Fri | Feb 12 | **DUE** | **Simulation Participation Costco** |  |
 
 ### Week 5: Module 4: Put the plan together
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Feb 15 | **DUE** | **Blog Commenting** | Textbook Chapter 5 |  |
-| Tue | Feb 16 | 🏫 **In person** | **Put the plan together** | Big question: With our strengths and the world around us, what should we do?<br>Steps: Find the main problem. List the choices. Pick one.<br>Extra tool: Use a TOWS chart to come up with more choices. | SWOT (and TOWS) |
-| Wed | Feb 17 | **DUE** | **Simulation Reflection Costco** | Look at three ways into groceries: 1) buy Whole Foods, 2) build its own stores, 3) team up with a grocer. Which one best fixes the main problem? What belief, if it is wrong, could break your plan? |  |
-| Thu | Feb 18 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Amazon** | Play the Amazon case with your team. |  |
-| Fri | Feb 19 | **DUE** | **Simulation Participation Amazon** | Write what you learned this week. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Feb 15 | **DUE** | **Blog Commenting** |  |
+| Tue | Feb 16 | 🏫 **In person** | **Put the plan together** | SWOT (and TOWS) |
+| Wed | Feb 17 | **DUE** | **Simulation Reflection Costco** |  |
+| Thu | Feb 18 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Amazon** |  |
+| Fri | Feb 19 | **DUE** | **Simulation Participation Amazon** |  |
 
 ### Week 6: Midterm
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Feb 22 | Free day | Nothing due. |  |  |
-| Tue | Feb 23 | 🏫 **In person** | **Midterm review and midterm project** | We look back at the first half. You get your team project. |  |
-| Wed | Feb 24 | **DUE** | **Simulation Reflection Amazon** | Work on your midterm project. |  |
-| Thu | Feb 25 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** | Your team meets with the teacher for help. |  |
-| Fri | Feb 26 | Free day | Nothing due. | Work on your team video. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Feb 22 | Free day | Nothing due. |  |
+| Tue | Feb 23 | 🏫 **In person** | **Midterm review and midterm project** |  |
+| Wed | Feb 24 | **DUE** | **Simulation Reflection Amazon** |  |
+| Thu | Feb 25 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** |  |
+| Fri | Feb 26 | Free day | Nothing due. |  |
 
 ### Week 7: Midterm
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Mar 1 | Free day | Nothing due. | Work on your team video. |  |
-| Tue | Mar 2 | 🏫💻 **HyFlex** [Sec 1][tue-mar-1] · [Sec 2][tue-mar-2] | **Coaching session** | Your team meets with the teacher for help. |  |
-| Wed | Mar 3 | **DUE** | **Team report and video** | Have your team video ready. We watch it in class on Thursday. |  |
-| Thu | Mar 4 | 🏫 **In person** (BUSN 226) | **Midterm assignment and instructor review** | We watch the team videos and give tips. |  |
-| Fri | Mar 5 | Free day | Nothing due. |  |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Mar 1 | Free day | Nothing due. |  |
+| Tue | Mar 2 | 🏫💻 **HyFlex** [Sec 1][tue-mar-1] · [Sec 2][tue-mar-2] | **Coaching session** |  |
+| Wed | Mar 3 | **DUE** | **Team report and video** |  |
+| Thu | Mar 4 | 🏫 **In person** (BUSN 226) | **Midterm assignment and instructor review** |  |
+| Fri | Mar 5 | Free day | Nothing due. |  |
 
 ### Week 8: Module 5: New ideas, tech, and AI
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Mar 8 | **DUE** | **Blog Commenting** | Textbook Chapter 6-7 |  |
-| Tue | Mar 9 | 🏫 **In person** | **New ideas, tech, and AI** | Big question: Which skills must we own? Which can we get from others?<br>Compare speed, cost, control, what we learn, and how much we need others.<br>Key question: Should we build it, buy it, or team up for it? | Build, Buy, or Partner |
-| Wed | Mar 10 | free day |  |  |  |
-| Thu | Mar 11 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Microsoft** | Play the Microsoft case with your team. |  |
-| Fri | Mar 12 | **DUE** | **Simulation Participation Microsoft** | Write what you learned this week. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Mar 8 | **DUE** | **Blog Commenting** |  |
+| Tue | Mar 9 | 🏫 **In person** | **New ideas, tech, and AI** | Build, Buy, or Partner |
+| Wed | Mar 10 | free day |  |  |
+| Thu | Mar 11 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Microsoft** |  |
+| Fri | Mar 12 | **DUE** | **Simulation Participation Microsoft** |  |
 
 ### Week 9: Spring Break
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon to Fri | Mar 15 to 19 | No class | Spring Break (Mar 15 to 19) | No class. Nothing due. Have fun! |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon to Fri | Mar 15 to 19 | No class | Spring Break (Mar 15 to 19) |  |
 
 ### Week 10: Module 6: Going global, risk, and the long run
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Mar 22 | **DUE** | **Blog Commenting** | Textbook Chapter 8-9 |  |
-| Tue | Mar 23 | 🏫 **In person** | **Going global, risk, and the long run** | Big question: When does a change in a country make our plan stop working?<br>Look most at laws and politics. Set clear signs that tell us when to act.<br>Key question: Should we change for each country, group countries, or use the gaps between them? | CAGE and scenario planning |
-| Wed | Mar 24 | **DUE** | **Simulation Reflection: Microsoft** | Look at three choices: stay, stop for a while, or leave. What would make you pick each one? How should workers, store owners, stock owners, and towns count in the choice? |  |
-| Thu | Mar 25 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: McDonald's** | Play the McDonald's case with your team. |  |
-| Fri | Mar 26 | **DUE** | **Simulation Participation McDonald's** | Write what you learned this week. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Mar 22 | **DUE** | **Blog Commenting** |  |
+| Tue | Mar 23 | 🏫 **In person** | **Going global, risk, and the long run** | CAGE and scenario planning |
+| Wed | Mar 24 | **DUE** | **Simulation Reflection: Microsoft** |  |
+| Thu | Mar 25 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: McDonald's** |  |
+| Fri | Mar 26 | **DUE** | **Simulation Participation McDonald's** |  |
 
 ### Week 11: Module 7: How to set up the company
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Mar 29 | **DUE** | **Blog Commenting** | Textbook Chapter 10 |  |
-| Tue | Mar 30 | 🏫 **In person** | **How to set up the company** | Big question: Who should decide? Who must work together? What should we reward?<br>Key question: What if the two biggest unknowns go opposite ways? | Match the setup to the plan, plus checks |
-| Wed | Mar 31 | **DUE** | **Simulation Reflection McDonald's** | Which choices should the streaming team make? Which should the film studios make? Name one way to help them work together. Name one score that cuts fights between them. |  |
-| Thu | Apr 1 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Disney** | Play the Disney case with your team. |  |
-| Fri | Apr 2 | **DUE** | **Simulation Participation Disney** | Write what you learned this week. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Mar 29 | **DUE** | **Blog Commenting** |  |
+| Tue | Mar 30 | 🏫 **In person** | **How to set up the company** | Match the setup to the plan, plus checks |
+| Wed | Mar 31 | **DUE** | **Simulation Reflection McDonald's** |  |
+| Thu | Apr 1 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Disney** |  |
+| Fri | Apr 2 | **DUE** | **Simulation Participation Disney** |  |
 
 ### Week 12: Module 8: Doing right by people
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Apr 5 | **DUE** | **Blog Commenting** | Textbook Chapter 11 |  |
-| Tue | Apr 6 | 🏫 **In person** | **Doing right by people** | Big question: Who gains? Who pays the cost? What do we owe them?<br>Also find where what is good for people and good for the business meet. This is called shared value.<br>Key question: How do we get riders and drivers to both join and help each other? | Stakeholder map and duties to society (CSR) |
-| Wed | Apr 7 | **DUE** | **Simulation Reflection Disney** | Pick one safety step Uber should pay for. Pick one way to check that it works. Defend your pick, even if it cuts profit for now. What trade-off is still not solved? |  |
-| Thu | Apr 8 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Uber** | Play the Uber case with your team. |  |
-| Fri | Apr 9 | **DUE** | **Simulation Participation Uber** | Write what you learned this week. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Apr 5 | **DUE** | **Blog Commenting** |  |
+| Tue | Apr 6 | 🏫 **In person** | **Doing right by people** | Stakeholder map and duties to society (CSR) |
+| Wed | Apr 7 | **DUE** | **Simulation Reflection Disney** |  |
+| Thu | Apr 8 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Simulation: Uber** |  |
+| Fri | Apr 9 | **DUE** | **Simulation Participation Uber** |  |
 
 ### Week 13: Wrap up and final project
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Apr 12 | Free day | Nothing due. |  |  |
-| Tue | Apr 13 | 🏫 **In person** | **Course review and final project** | We look back at the whole class. You get your final team project. |  |
-| Wed | Apr 14 | Free day | Simulation Reflection Uber | Work on your final project. |  |
-| Thu | Apr 15 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** | Your team meets with the teacher for help. |  |
-| Fri | Apr 16 | Free day | Nothing due. |  |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Apr 12 | Free day | Nothing due. |  |
+| Tue | Apr 13 | 🏫 **In person** | **Course review and final project** |  |
+| Wed | Apr 14 | Free day | Simulation Reflection Uber |  |
+| Thu | Apr 15 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** |  |
+| Fri | Apr 16 | Free day | Nothing due. |  |
 
 ### Week 14: Final project work
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Apr 19 | Free day | Nothing due. | Work on your group project. |  |
-| Tue | Apr 20 | 🏫💻 **HyFlex** [Sec 1][tue-apr-1] · [Sec 2][tue-apr-2] | **Coaching session** | Your team meets with the teacher for help. |  |
-| Wed | Apr 21 | Free day | Nothing due. | Work on your group project. |  |
-| Thu | Apr 22 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** | Your team meets with the teacher for help. |  |
-| Fri | Apr 23 | Free day | Nothing due. | Work on your group project. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Apr 19 | Free day | Nothing due. |  |
+| Tue | Apr 20 | 🏫💻 **HyFlex** [Sec 1][tue-apr-1] · [Sec 2][tue-apr-2] | **Coaching session** |  |
+| Wed | Apr 21 | Free day | Nothing due. |  |
+| Thu | Apr 22 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** |  |
+| Fri | Apr 23 | Free day | Nothing due. |  |
 
 ### Week 15: Final project work
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | Apr 26 | Free day | Nothing due. | Work on your group project. |  |
-| Tue | Apr 27 | 🏫💻 **HyFlex** [Sec 1][tue-apr-1] · [Sec 2][tue-apr-2] | **Coaching session** | Your team meets with the teacher for help. |  |
-| Wed | Apr 28 | Free day | Nothing due. | Work on your group project. |  |
-| Thu | Apr 29 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** | Your team meets with the teacher for help. |  |
-| Fri | Apr 30 | Free day | Nothing due. | Work on your group project. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | Apr 26 | Free day | Nothing due. |  |
+| Tue | Apr 27 | 🏫💻 **HyFlex** [Sec 1][tue-apr-1] · [Sec 2][tue-apr-2] | **Coaching session** |  |
+| Wed | Apr 28 | Free day | Nothing due. |  |
+| Thu | Apr 29 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** |  |
+| Fri | Apr 30 | Free day | Nothing due. |  |
 
 ### Final: Final week
 
-| Day | Date | Type | What happens | Details | Thinking tool |
-|---|---|---|---|---|---|
-| Mon | May 3 | Free day | Nothing due. | Get your report and video ready. |  |
-| Tue | May 4 | **DUE** | **Final report and video** | Hand in your team report and video. |  |
-| Thu | May 6 | No class | Final grades | Grades are posted. Look at your grade. |  |
+| Day | Date | Type | What happens | Thinking tool |
+| --- | --- | --- | --- | --- |
+| Mon | May 3 | Free day | Nothing due. |  |
+| Tue | May 4 | **DUE** | **Final report and video** |  |
+| Thu | May 6 | No class | Final grades |  |
 
 [thu-1]: https://teams.microsoft.com/meet/2643085864555280?p=1hr7DSNyugnrlFfDmm
 [thu-2]: https://teams.microsoft.com/meet/2787953034745232?p=gY5DiywJp9bMMwhD7i
