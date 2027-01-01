@@ -42,8 +42,7 @@ Pick A or B in your team chat. Use the same column for the whole team.
 | Your job | Help a business owner apply for insurance. Start with their first request. Get the form ready to send. | Turn an idea into a social media post. Then reply to a customer. |
 | Firm to study | [Insure Connecticut](https://www.myinsurect.com) | [IVI Cosmetics](https://milave.us) makes Milave hair care products. |
 | **Today test link** (each student) | **TBA** | **TBA** |
-| **Improved link** (each student) | **TBA** | **TBA** |
-| **Workflow submission link** (leader only) | **TBA** | **TBA** |
+| **Workflow improvement link** (Whole Team) | **TBA** | **TBA** |
 
 The firms are real. The clients, brand, files, and AI helpers in the practice tasks are made up.
 

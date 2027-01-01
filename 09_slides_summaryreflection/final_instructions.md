@@ -41,7 +41,6 @@ Find your midterm option. **Each student** uses the final workplace link to join
 | What you need | Option A — Insurance Intake | Option B — Creator Workflow |
 | --- | --- | --- |
 | **Final workplace link** (each student) | **TBA** | **TBA** |
-| **Workflow submission link** (leader only) | **TBA** | **TBA** |
 
 ## Step 2. Improve one workflow as a team
 
