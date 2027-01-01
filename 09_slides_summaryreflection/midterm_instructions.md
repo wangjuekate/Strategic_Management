@@ -1,150 +1,173 @@
-# Strategic Analysis of a Traditional Firm's Real Request
+# Midterm: Find a better way to do a job
 
-Act as a consulting team advising the leadership of an established, traditional firm that has publicly asked for help with a real problem. Diagnose the firm's performance, assess its external environment and internal capabilities, and recommend a coherent competitive strategy that answers its request.
+A **workflow** is the set of steps you take to do a job.
 
-A traditional firm is an established, non-startup business, as a rule of thumb at least 20 years old, in a sector such as manufacturing, insurance, retail, utilities, food, logistics, or construction. Connecticut firms are encouraged. The instructor approves every client.
+First, try the job on your own in **Today**. Then work as a team in **Improved**. Study a real firm, improve the steps, and make a video.
 
-## Choosing the client and its request
+## What to turn in, where, and when
 
-The firm's request must be public and documented. Acceptable sources include:
+**TBA** means we don't know yet. We'll fill it in here when we do.
 
-- an open-innovation or partner-challenge portal the firm runs;
-- a case-competition prompt the firm sponsors;
-- a published RFP, RFI, or supplier call;
-- a challenge the firm states in its 10-K, annual report, investor presentation, or earnings call (quote it); or
-- an industry or regulator request that the firm has publicly answered.
+| What | Who | Where | Deadline |
+| --- | --- | --- | --- |
+| 1. Your team's option (A or B) | Team | Your team chat | **TBA** |
+| 2. Microsoft form and **Today** test | Each student | **Today test link** in Step 1 | **TBA** (finish before you start Improved) |
+| 3. One **workflow** (100 points) | Whole Team | **Workflow submission link** in Step 1 | **Wed, Mar 3, 2027** (time: **TBA**) |
+| 4. One **video link** (100 points) | Whole Team | Last step of **Improved** | **Wed, Mar 3, 2027** (time: **TBA**) |
 
-Quote the request word for word, with its URL and the date you accessed it. Submit the firm, the quoted request, and its source with your team-formation proposal for instructor approval.
+The midterm is **20% of your course grade**. You do not need to turn in a report, slides, or a Google Doc.
 
-Work only from public and authorized information. Do not contact the firm as its consultant, request confidential data, or imply that the firm endorsed or commissioned your work.
+Late work loses 10% per day. We do not take it more than one week late. See [Late Work](../Syllabus.md#late-work) in the syllabus.
 
-## Deliverables and grading
+## Class dates and coaching sessions
 
-A team of five students (a Team Leader and four members) produces one integrated consulting report, an evidence and reflection appendix, references, individual contribution summaries, and one team client presentation video. Students approved for the individual version follow the **Individual option** section below.
+Section 1 meets at 12:30–1:45 PM. Section 2 meets at 2:00–3:15 PM.
 
-| Item | Team (recommended) | Individual (instructor approval required) |
+| Date | What happens | How to join |
 | --- | --- | --- |
-| Who writes the report | Five people; each owns one section, and the team reviews it together | One person writes and checks all five sections |
-| Report | One PDF; no fixed page minimum | One PDF; 8–10 pages of main text, plus appendix and references |
-| Simulation reflections | Four, one per section owner | All four, written by the same student |
-| Sources | Shared source register | At least eight credible sources, at least three of them firm-specific |
-| Video | 15–20 minutes; everyone presents | 10–12 minutes; one student presents everything |
-| Video review | Team review on the study day | Self-review on the study day, plus written feedback from one classmate |
-| Deadlines, points, and course weight | As posted | Same as teams; no extension or extra credit for working alone |
+| Tue, Feb 23 | Midterm review and project start | In person, BUSN 226 |
+| **Thu, Feb 25** | **Coaching session 1** | BUSN 226 or Teams: [Sec 1][thu-1] · [Sec 2][thu-2] |
+| **Tue, Mar 2** | **Coaching session 2** (last one before the deadline) | BUSN 226 or Teams: [Sec 1][tue-mar-1] · [Sec 2][tue-mar-2] |
+| **Wed, Mar 3** | **Workflow and video due** | Submit online |
+| Thu, Mar 4 | Midterm assignment and instructor review | In person, BUSN 226 |
 
-The report is worth 100 points. The team client presentation video is separately worth 100 points. These are editable template defaults; the instructor sets deadlines, length, and any course-specific requirements. Reflections are assessed within the relevant report section, not as extra points.
+Use coaching to ask questions and get help with your project. Bring your latest draft. If you come in person, you can use a participation card to earn extra credit toward your in-class participation score. You can't earn this extra credit on Teams.
 
-## Report requirements
+## Step 1. Pick one option with your team
 
-### A. Executive Recommendation and Action Plan — 10 points
+Pick A or B in your team chat. Use the same column for the whole team.
 
-Owner: Team Leader
+| What you need | Option A — Insurance Intake | Option B — Creator Workflow |
+| --- | --- | --- |
+| Your job | Help a business owner apply for insurance. Start with their first request. Get the form ready to send. | Turn an idea into a social media post. Then reply to a customer. |
+| Firm to study | [Insure Connecticut](https://www.myinsurect.com) | [IVI Cosmetics](https://milave.us) makes Milave hair care products. |
+| **Today test link** (each student) | **TBA** | **TBA** |
+| **Improved link** (each student) | **TBA** | **TBA** |
+| **Workflow submission link** (leader only) | **TBA** | **TBA** |
 
-- Define the client, decision scope, time horizon, and central strategic problem.
-- Restate the firm's request in one sentence, explain why it matters now, and state what decision a good answer would let the firm make.
-- Synthesize sections B–E into one evidence-based recommendation that answers the request, explaining the most important trade-offs and uncertainties.
-- Set out a 30/60/90-day action plan with owners, resources, milestones, KPIs, and triggers for revisiting the strategy.
+The firms are real. The clients, brand, files, and AI helpers in the practice tasks are made up.
 
-### B. Assessing Organizational Performance — 25 points
+### Plan who does what
 
-Owner: Member 1
+Work in a team of up to five if you can. **Seat 1 is the team leader.**
 
-- Assess financial and nonfinancial performance using a balanced set of relevant measures; show definitions, calculations, periods, and data sources.
-- Compare results with prior periods, stated objectives, and available competitors or benchmarks. Distinguish symptoms from plausible causes.
-- Identify the most consequential performance gaps and explain their strategic implications. Avoid treating correlation as proof of causation.
-- Explain which performance gaps help account for the firm's request, and which do not.
-- For each topic in sections B–E, include a simulation reflection: identify the round or decision, your original rationale and expected result, the observed result with a data reference, the course concept that explains it, and what you would do differently. Consider alternative explanations and limitations. If the simulation does not cover a topic, label that limitation and explain how the concept could apply; do not invent a decision or outcome.
+| Team size | How to split the work |
+| --- | --- |
+| 5 | Seats 2 through 5 each take one question in Step 3 and one part in Step 4. The leader puts the work together. |
+| 4 | Seats 2 through 4 each take one question and one part. Any team member can take the last question and part. |
+| 2 or 3 | Share all four questions and all four parts. |
+| 1 | Get your teacher's OK first. Do all four questions and all four parts. Keep your answers short. |
 
-### C. External Analyses — 25 points
+The steps, due dates, and grading rules are the same for all team sizes.
 
-Owner: Member 2
+## Step 2. Take the Today test on your own
 
-- Define the industry, market, customer segments, and geographic scope relevant to the client.
-- Apply PESTEL and industry competition analysis selectively, using evidence to explain the forces that materially affect the client.
-- Compare competitors and customer alternatives; prioritize opportunities and threats and explain how uncertainty could change their importance.
-- Identify the external forces that created or sharpened the request, and how competitors are responding to the same forces.
-- For each topic in sections B–E, include a simulation reflection: identify the round or decision, your original rationale and expected result, the observed result with a data reference, the course concept that explains it, and what you would do differently. Consider alternative explanations and limitations. If the simulation does not cover a topic, label that limitation and explain how the concept could apply; do not invent a decision or outcome.
+Set aside about **85 minutes**. Never put a real client's or customer's details in an AI tool.
 
-### D. Internal Analyses — 20 points
+1. Open the **Today test link** for your option.
+2. To start, open the Microsoft form. Fill it out and send it.
+3. Do the first case or post by hand, without AI.
+4. Do the next two with the AI helpers. Check their work for mistakes.
+5. Log the time you spent in minutes.
+6. **Save your note** at the end. You will need it in Improved.
 
-Owner: Member 3
+Your Today score, time, and test results do not count toward your grade.
 
-- Assess the client's resources, capabilities, activities, and cost or differentiation drivers using VRIO and value-chain analysis where useful.
-- Support strengths and weaknesses with operational, financial, or organizational evidence; distinguish current capabilities from aspirations.
-- Identify capability gaps, constraints, and sources of competitive advantage, including how durable or imitable they are.
-- Explain which capabilities enable the firm to meet its request and which gaps it must close or source from partners.
-- For each topic in sections B–E, include a simulation reflection: identify the round or decision, your original rationale and expected result, the observed result with a data reference, the course concept that explains it, and what you would do differently. Consider alternative explanations and limitations. If the simulation does not cover a topic, label that limitation and explain how the concept could apply; do not invent a decision or outcome.
+## Step 3. Study the firm as a team
 
-### E. Synthesize Strategy — 20 points
+Open the **Improved link** for your option. Use the tools below to study the firm you picked in Step 1. The last column shows the examples from class.
 
-Owner: Member 4
+| Question | Tools to use | Class example |
+| --- | --- | --- |
+| 1. How well is the firm doing? | Balanced Scorecard and benchmarks | NVIDIA |
+| 2. What could help or hurt the firm from the outside? | Five Forces and PESTEL | Netflix |
+| 3. What does the firm do well? Where is it weak? | Value Chain and VRIO | Costco |
+| 4. What should the firm do next? | SWOT and TOWS | Amazon |
 
-- Integrate performance, external, and internal findings into a concise diagnosis; use SWOT/TOWS to connect evidence to strategic options rather than merely list observations.
-- Compare at least two feasible strategic alternatives and the status quo using explicit criteria, trade-offs, resource needs, risks, and expected outcomes.
-- Recommend a strategy with a clear customer/value proposition and competitive logic; explain rejected alternatives and test sensitivity to key assumptions.
-- State whether your recommendation answers the request as the firm framed it or reframes it, and justify the choice with evidence.
-- For each topic in sections B–E, include a simulation reflection: identify the round or decision, your original rationale and expected result, the observed result with a data reference, the course concept that explains it, and what you would do differently. Consider alternative explanations and limitations. If the simulation does not cover a topic, label that limitation and explain how the concept could apply; do not invent a decision or outcome.
+For **each question**, show how you used the tools. Give your answer and list your sources. Pick your main finding. Explain how it could help you improve the job.
 
-## Evidence and simulation reflection
+### Check your facts
 
-Include an evidence appendix with:
+- Use only what the public can see. Do not contact the firm or fill out forms on its site.
+- Do not say or hint that the firm asked for your work or backs it.
+- Give a link and a date for each fact. If you can't find an answer, write **UNKNOWN**. If you make a guess, call it a guess.
+- If the firm makes a claim about itself or a product, start with “The company says …”
+- **Option B only** — Leave out all details about a family member's health.
 
-- a request evidence entry: the quoted request, its source and access date, and the limits of what is publicly known about it;
-- a source register: claim, source or simulation round, date, and limitation;
-- relevant calculations and assumptions; and
-- the four topic reflections.
+## Step 4. Build and submit one workflow as a team
 
-Clearly separate simulation observations, external evidence, and proposed actions. Cite and date sources; disclose material AI assistance and verify its claims. Use authorized data and anonymize personal information where appropriate.
+In **Improved**, write all four parts of your new workflow.
 
-## Study week and presentation review
+| Part | What to write |
+| --- | --- |
+| 1. AI instructions | What do you tell each AI helper to do? |
+| 2. Handoffs | What must the AI show a person? What must that person check? |
+| 3. Steps for people | What steps does a person take each time? Do they need a second person to help? |
+| 4. Order and rules | What comes first? What must never happen? |
 
-Use the study week to reconcile evidence and rehearse the client presentation. On the study day, review the team presentation video and record timestamps, strengths, gaps, and at least two specific improvements with owners. These are preparation and reflection activities, not additional consulting topics. Include the review in the appendix.
+For **each part**, explain your choice. Fill in the blanks to get started.
 
-## Client presentation video rubric
+> We learned ___ about the firm. In Today, we saw ___ go wrong or take too long. We changed ___ to fix it. We expect ___.
 
-- 20 points — Client request and diagnosis: Explain the firm's request, its strategic problem, and the most consequential findings.
-- 25 points — Evidence and analysis: Use credible evidence, course concepts, and simulation learning; separate findings from assumptions.
-- 25 points — Integrated recommendation and feasibility: Present a coherent recommendation, alternatives, trade-offs, resources, and risks.
-- 20 points — Implementation and accountability: Explain next steps, owners, measures, and decision gates.
-- 10 points — Communication: Deliver a clear, coordinated client presentation aligned with the report.
+### Before the leader clicks Submit
 
-## Grading approach
+- Test your AI instructions on the practice examples.
+- You may use AI. Name each tool you used. Say what it helped with and what you checked.
+- The leader writes two or three sentences about what each person did. The leader puts all four parts together and checks that they fit.
 
-Award credit for completeness, evidence quality, application of concepts, reasoning, feasibility, and consistency. Assess reflection through a specific decision, evidence of its outcome, explanation, and a justified revision. Weak simulation results can earn full credit when analyzed rigorously. Do not reward unsupported claims, assumed commercial success, or any suggestion that the firm has reviewed or endorsed the work.
+**You can submit the workflow only once.** The leader uses the workflow submission link in Step 1 to send the team's work in Improved by **Wed, Mar 3**.
 
-## Collaboration and writing
+## Step 5. Make one video and send the link
 
-Use team chat to coordinate research and revisions. Each member submits an accurate 2–3 sentence contribution summary. Everyone contributes to the client presentation. Use a concise consulting style: claim, evidence, implication, and recommendation. Tables and figures must support the argument and include sources.
+- **Team** — Your video must be **15–20 minutes** long. Everyone must speak.
+- **Working alone with approval** — Your video must be **10–12 minutes** long.
 
-## Submission
+### What to show in the video
 
-Write in this assignment's shared team document. After all four members submit, the leader integrates the report, checks sources and figures, adds the team presentation video link, and confirms team agreement in chat. Download the completed report as a PDF, upload it to the SkillSimm team file pool and the course LMS if required, then select that PDF and submit. If the shared document is unavailable, collaborate in a separate document and use the same PDF submission process.
+1. Tell us about the firm. Give your top finding for each of the four questions. Show your sources.
+2. Show all four parts of the workflow you sent in. Explain who does each job and who checks it.
+3. Show how each finding led to a change. What did you give up to make it work?
+4. Pick one mistake from Today. Show the step that would catch it.
+5. What should get better? How will you know? What are you still unsure of?
 
-## Individual option
+If you would change a step now, tell us in the video.
 
-**Team participation is strongly recommended.** A team divides the five report sections, the research, the four reflections, and the recording among five people, then checks the work together. An individual student does all of this alone, against the same rubrics, by the same deadlines.
+Open the video link in a private browser window. Make sure you can watch it without asking for access. **One person submits the video link in the last step of Improved by Wed, Mar 3.**
 
-The individual version exists for students who cannot take part in a team, such as students with an approved schedule conflict. Request it in team-formation week, with the reason, and wait for instructor approval. After team formation, a student may move to the individual version only with instructor approval, for example when a team breaks down and the instructor reassigns members. Leaving a team to avoid shared work is not a reason for approval.
+## How you earn points
 
-- **Client and request:** Choose and quote a firm's public request exactly as teams do, and submit it for approval in team-formation week.
-- **Report:** Write sections A–E yourself, in 8–10 pages of main text plus the title page, evidence appendix, and references. Each section meets the full team requirements. Scope may be narrower, such as one business unit or one market, but no section may be left out.
-- **Reflections:** Write all four simulation reflections (sections B–E), each about a different decision or round.
-- **Evidence:** Use at least eight credible sources, at least three of them about the firm itself (filings, annual reports, investor presentations, or the firm's own statements). Include the full request evidence entry and source register.
-- **Video:** Record a 10–12-minute client presentation yourself that covers the request, all five sections, and the action plan.
-- **Video review:** On the study day, review your own video and record timestamps, strengths, gaps, and two specific improvements. Also obtain written feedback from one classmate who is not the reviewer of any other individual student, and include both in the appendix.
-- **Grading:** Individual students are graded with the same report and video rubrics as teams. Working alone does not waive any criterion, change the deadlines, or earn extra credit.
-- **Submission:** Submit your own report PDF and video link. Write "Individual version" on the title page. Contribution summaries are not required.
+We grade how well you explain your choices and back them up with facts. Small teams do not lose points for having less proof.
 
-### Individual checklist
+### Firm study and workflow — 100 points
 
-- [ ] Instructor approval for the individual version, and an approved firm and request.
-- [ ] Sections A–E complete in 8–10 pages, each meeting the team requirements.
-- [ ] Four simulation reflections, each on a different decision or round.
-- [ ] At least eight credible sources, three or more firm-specific; request evidence entry and source register complete.
-- [ ] A 10–12-minute video covering all five sections, consistent with the report.
-- [ ] Self-review and one classmate's written feedback in the appendix.
-- [ ] Report PDF and video link submitted by the posted deadlines; PDF opens and video plays without an access request.
+| Points | What earns the points |
+| --- | --- |
+| 40 | Each of the four answers is worth 10 points. Use the tools well, cite sources, and give one clear finding about your firm. |
+| 20 | Link each change to a finding about the firm and a problem you saw in Today. |
+| 30 | Give clear AI steps and checks. Make the job easy for a new person to follow. Set rules that stop real mistakes. |
+| 10 | Make all four parts fit. Say what you had to guess and what your plan can't do. |
 
-## Looking ahead to the final
+### Video — 100 points
 
-The midterm feeds the final project, which connects your work to a UConn case or venture opportunity. In Track A, you develop this firm's transformation proposal into a competition package. In Track B, you build a new venture or initiative inspired by this request. Note opportunities and ideas as you research.
+| Points | What earns the points |
+| --- | --- |
+| 20 | Explain how the firm is doing and what you learned. |
+| 25 | Use trusted sources and the class tools well. Tell facts, claims, and guesses apart. |
+| 25 | Show what you changed, why, and what you gave up. |
+| 20 | Say who does the work, who is in charge, and how you will tell if the plan works. |
+| 10 | Make the video clear and easy to follow. Show the same workflow you sent in. |
+
+## Final check
+
+- [ ] We all chose the same option.
+- [ ] Each of us sent the Microsoft form, did the Today test, and saved our own note.
+- [ ] We answered all four questions. Each answer has sources and one main finding.
+- [ ] Each of our four parts links a finding to a problem from Today.
+- [ ] The leader sent one workflow by Wed, Mar 3, with notes on who did what and how we used AI.
+- [ ] Our video fits the time limit. Everyone spoke.
+- [ ] We tested the video link in a private window and sent it in the last step of Improved by Wed, Mar 3.
+
+[thu-1]: https://teams.microsoft.com/meet/2643085864555280?p=1hr7DSNyugnrlFfDmm
+[thu-2]: https://teams.microsoft.com/meet/2787953034745232?p=gY5DiywJp9bMMwhD7i
+[tue-mar-1]: https://teams.microsoft.com/meet/2562457273162399?p=9wPxYbsX4j1PkYG79m
+[tue-mar-2]: https://teams.microsoft.com/meet/2963386973473236?p=P8FUTmZ0NflAzxADHg

@@ -25,7 +25,7 @@ Simulation and coaching sessions use a HyFlex format. I’ll teach from our clas
 
 MENT 4900 is the capstone strategic management course for the business program. The course examines how organizations create value, build competitive advantage, and sustain performance through strategic analysis, formulation, and implementation. Students integrate knowledge across business functions to assess organizational performance, diagnose strategic problems, compare alternatives, and recommend feasible actions.
 
-We analyze organizations within their economic, technological, social, political, and international environments. Cases, simulations, individual reflection, and a team strategic analysis project connect analytical frameworks to managerial decisions. Throughout the semester, students consider the financial and nonfinancial consequences of strategy for the enterprise and its stakeholders.
+We analyze organizations within their economic, technological, social, political, and international environments. Cases, simulations, individual reflection, and a team workflow project connect analytical frameworks to managerial decisions. Throughout the semester, students consider the financial and nonfinancial consequences of strategy for the enterprise and its stakeholders.
 
 This course addresses four learning pillars:
 
@@ -52,7 +52,7 @@ By the end of this course, students will be able to:
 4. **Synthesize Recommendations**: Compare actionable business-level and corporate-level alternatives with their trade-offs.
 5. **Evaluate Innovation & Global Exposure**: Assess innovation, digital and AI capabilities, international exposure, and stakeholder consequences.
 6. **Plan Implementation**: Develop an implementation timeline with responsibilities, resource requirements, performance measures, and contingencies.
-7. **Communicate Strategically**: Defend strategic recommendations through collaborative research, a project website, and recorded presentations.
+7. **Communicate Strategically**: Defend strategic recommendations through collaborative research, a team workflow, and recorded presentations.
 8. **Reflect Critically**: Reflect on simulation decisions, team processes, uncertainty, and the use of generative AI.
 
 ***
@@ -86,7 +86,7 @@ To join on Teams, select **Sec 1** or **Sec 2** for your meeting.
 | Tue, Mar 2 HyFlex sessions | [Join Sec 1][tue-mar-1] | [Join Sec 2][tue-mar-2] |
 | Tue, Apr 20 and Tue, Apr 27 HyFlex sessions | [Join Sec 1][tue-apr-1] | [Join Sec 2][tue-apr-2] |
 
-Work is due on Monday, Wednesday, and Friday.
+Work is due on Monday, Wednesday, and Friday. The final project is due on Tuesday, May 4.
 
 ### Week 1: Module 0: Start the class
 
@@ -143,9 +143,9 @@ Work is due on Monday, Wednesday, and Friday.
 | Day | Date | Type | What happens | Thinking tool |
 | --- | --- | --- | --- | --- |
 | Mon | Feb 22 | Free day | Nothing due. |  |
-| Tue | Feb 23 | 🏫 **In person** | **Midterm review and midterm project** |  |
+| Tue | Feb 23 | 🏫 **In person** | **Midterm review and midterm project** ([instructions](./09_slides_summaryreflection/midterm_instructions.md)) |  |
 | Wed | Feb 24 | **DUE** | **Simulation Reflection Amazon** |  |
-| Thu | Feb 25 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** |  |
+| Thu | Feb 25 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Midterm coaching session 1** |  |
 | Fri | Feb 26 | Free day | Nothing due. |  |
 
 ### Week 7: Midterm
@@ -153,8 +153,8 @@ Work is due on Monday, Wednesday, and Friday.
 | Day | Date | Type | What happens | Thinking tool |
 | --- | --- | --- | --- | --- |
 | Mon | Mar 1 | Free day | Nothing due. |  |
-| Tue | Mar 2 | 🏫💻 **HyFlex** [Sec 1][tue-mar-1] · [Sec 2][tue-mar-2] | **Coaching session** |  |
-| Wed | Mar 3 | **DUE** | **Team report and video** |  |
+| Tue | Mar 2 | 🏫💻 **HyFlex** [Sec 1][tue-mar-1] · [Sec 2][tue-mar-2] | **Midterm coaching session 2** |  |
+| Wed | Mar 3 | **DUE** | **Midterm team workflow and video** ([instructions](./09_slides_summaryreflection/midterm_instructions.md)) |  |
 | Thu | Mar 4 | 🏫 **In person** (BUSN 226) | **Midterm assignment and instructor review** |  |
 | Fri | Mar 5 | Free day | Nothing due. |  |
 
@@ -209,9 +209,9 @@ Work is due on Monday, Wednesday, and Friday.
 | Day | Date | Type | What happens | Thinking tool |
 | --- | --- | --- | --- | --- |
 | Mon | Apr 12 | Free day | Nothing due. |  |
-| Tue | Apr 13 | 🏫 **In person** | **Course review and final project** |  |
+| Tue | Apr 13 | 🏫 **In person** | **Course review and final project** ([instructions](./09_slides_summaryreflection/final_instructions.md)) |  |
 | Wed | Apr 14 | Free day | Simulation Reflection Uber |  |
-| Thu | Apr 15 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** |  |
+| Thu | Apr 15 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Final coaching session 1** |  |
 | Fri | Apr 16 | Free day | Nothing due. |  |
 
 ### Week 14: Final project work
@@ -219,9 +219,9 @@ Work is due on Monday, Wednesday, and Friday.
 | Day | Date | Type | What happens | Thinking tool |
 | --- | --- | --- | --- | --- |
 | Mon | Apr 19 | Free day | Nothing due. |  |
-| Tue | Apr 20 | 🏫💻 **HyFlex** [Sec 1][tue-apr-1] · [Sec 2][tue-apr-2] | **Coaching session** |  |
+| Tue | Apr 20 | 🏫💻 **HyFlex** [Sec 1][tue-apr-1] · [Sec 2][tue-apr-2] | **Final coaching session 2** |  |
 | Wed | Apr 21 | Free day | Nothing due. |  |
-| Thu | Apr 22 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** |  |
+| Thu | Apr 22 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Final coaching session 3** |  |
 | Fri | Apr 23 | Free day | Nothing due. |  |
 
 ### Week 15: Final project work
@@ -229,9 +229,9 @@ Work is due on Monday, Wednesday, and Friday.
 | Day | Date | Type | What happens | Thinking tool |
 | --- | --- | --- | --- | --- |
 | Mon | Apr 26 | Free day | Nothing due. |  |
-| Tue | Apr 27 | 🏫💻 **HyFlex** [Sec 1][tue-apr-1] · [Sec 2][tue-apr-2] | **Coaching session** |  |
+| Tue | Apr 27 | 🏫💻 **HyFlex** [Sec 1][tue-apr-1] · [Sec 2][tue-apr-2] | **Final coaching session 4** |  |
 | Wed | Apr 28 | Free day | Nothing due. |  |
-| Thu | Apr 29 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Coaching session** |  |
+| Thu | Apr 29 | 🏫💻 **HyFlex** [Sec 1][thu-1] · [Sec 2][thu-2] | **Final coaching session 5** |  |
 | Fri | Apr 30 | Free day | Nothing due. |  |
 
 ### Final: Final week
@@ -239,7 +239,7 @@ Work is due on Monday, Wednesday, and Friday.
 | Day | Date | Type | What happens | Thinking tool |
 | --- | --- | --- | --- | --- |
 | Mon | May 3 | Free day | Nothing due. |  |
-| Tue | May 4 | **DUE** | **Final report and video** |  |
+| Tue | May 4 | **DUE** | **Final team workflow and video** ([instructions](./09_slides_summaryreflection/final_instructions.md)) |  |
 | Thu | May 6 | No class | Final grades |  |
 
 [thu-1]: https://teams.microsoft.com/meet/2643085864555280?p=1hr7DSNyugnrlFfDmm
@@ -257,8 +257,8 @@ Work is due on Monday, Wednesday, and Friday.
 |---|---:|
 | Individual blog comments, simulation participation and reflection | 50% |
 | In-class participation | 10% |
-| Midterm team project: Website Part A, slides, and video | 20% |
-| Final team project: completed website, slides, and video | 20% |
+| Midterm team project: workflow and video | 20% |
+| Final team project: improved workflow and video | 20% |
 | **Total** | **100%** |
 
 ### 1. Individual Assignments (60%)
@@ -277,13 +277,26 @@ Work is due on Monday, Wednesday, and Friday.
 - Students may also propose a brief "Strategic Chat" about a business article connected to the course (submit for instructor approval at least 48 hours in advance).
 
 
-### 2. Team Strategic Analysis Project (40%)
+### 2. Team Workflow Project (40%)
 
-Teams of 1–5 students analyze a publicly traded company, identify a central strategic issue, compare feasible responses, and recommend an implementation plan, delivered through a website and recorded presentations.
+A **workflow** is the set of steps people take to do a job. Teams of up to five students study a real firm, improve one of its jobs with AI helpers and human checks, and explain their choices in a video. Working alone requires instructor approval.
 
-**Deliverables:**
-- **Midterm team project (20%)** — Website Part A: company introduction, strategic issue, performance assessment, external and internal analyses; slides and recorded presentation
-- **Final team project (20%)** — defensible strategic recommendation: alternatives, innovation/international/organizational/stakeholder issues, implementation timeline, responsibilities, measures, and contingencies; completed website and recorded presentation
+Each team picks one option at midterm and keeps it for the final:
+
+- **Option A — Insurance Intake:** help a business owner apply for insurance (firm to study: Insure Connecticut).
+- **Option B — Creator Workflow:** turn an idea into a social media post and reply to a customer (firm to study: IVI Cosmetics, maker of Milave).
+
+| | Midterm (20%) | Final (20%) |
+|---|---|---|
+| **What you do** | Try the job on your own in **Today**. Then study the firm and build a better workflow as a team in **Improved**. | Improve your midterm workflow in the **final workplace**. |
+| **Class tools** | Balanced Scorecard and benchmarks; Five Forces and PESTEL; Value Chain and VRIO; SWOT and TOWS | Build, Buy, or Partner; CAGE and scenario planning; Strategy, Structure, and Controls; Stakeholder map and CSR |
+| **What you turn in** | One team workflow (100 points) and one video link (100 points) | One final team workflow (100 points) and one video link (100 points) |
+| **Where to submit** | Workflow: team leader uses the submission link (**TBA**). Video link: last step of Improved. | Workflow: team leader uses the submission link (**TBA**). Video link: last step of the final workplace. |
+| **Deadline** | **Wed, Mar 3, 2027** (time: **TBA**) | **Tue, May 4, 2027** (time: **TBA**) |
+| **Coaching sessions** | Thu, Feb 25 · Tue, Mar 2 | Thu, Apr 15 · Tue, Apr 20 · Thu, Apr 22 · Tue, Apr 27 · Thu, Apr 29 |
+| **Full instructions** | [Midterm instructions](./09_slides_summaryreflection/midterm_instructions.md) | [Final instructions](./09_slides_summaryreflection/final_instructions.md) |
+
+Videos are 15–20 minutes for teams, and everyone speaks. Students approved to work alone make a 10–12 minute video. Coaching sessions are HyFlex and meet at your section's class time. See the [Course Schedule](#course-schedule) for Teams links.
 
 ***
 
@@ -338,9 +351,9 @@ This course emphasizes **case-based, evidence-driven strategic thinking** (analy
 
 - Analyze company cases using frameworks such as PESTEL, Five Forces, Value Chain, VRIO, SWOT/TOWS, CAGE, Balanced Scorecard, and Build–Buy–Partner
 - Participate in eight case-based strategic simulations and reflect on decisions, uncertainty, and trade-offs
-- Conduct external and internal analyses of a publicly traded company
+- Conduct external and internal analyses of a real firm
 - Develop and defend strategic recommendations in teams
-- Present findings through project websites and recorded presentations
+- Present findings through a team workflow and recorded presentations
 - Provide constructive peer feedback
 
 ### Creativity & Innovation Focus
