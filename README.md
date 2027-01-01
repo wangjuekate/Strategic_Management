@@ -34,7 +34,7 @@ Each module has two slide decks:
 | Slides | Status |
 |---|---|
 | Midterm summary | ⏳ coming soon |
-| Midterm project requirements | ⏳ coming soon |
+| [Midterm project requirements](./09_slides_summaryreflection/midterm_instructions.md) | ⏳ coming soon |
 | Midterm instructor feedback | ⏳ coming soon |
 
 ### Final (Weeks 13–15)
@@ -42,4 +42,4 @@ Each module has two slide decks:
 | Slides | Status |
 |---|---|
 | [Final summary](./09_slides_summaryreflection/final_review.html) | Available |
-| Final project requirements | ⏳ coming soon |
+| [Final project](./09_slides_summaryreflection/final_instructions.md) requirements | ⏳ coming soon |
